@@ -961,7 +961,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <author TEIform="author">Luc.</author> 
                      <title TEIform="title">Dom.</title>
                      <biblScope TEIform="biblScope">11</biblScope>
-                  </bibl>. (<itype lang="greek" opt="n" TEIform="itype">ves</itype>ṛ-, cf. <foreign lang="greek" TEIform="foreign">ge/ar, gi/ar[es</foreign>], Lat. <tr opt="n" TEIform="tr">vēr</tr>, Skt. <tr opt="n" TEIform="tr">vasantas</tr>, Lith. <tr opt="n" TEIform="tr">vasara</tr> 'summer'.)</sense>
+                  </bibl>. (<itype lang="greek" opt="n" TEIform="itype">ves</itype>r̥-, cf. <foreign lang="greek" TEIform="foreign">ge/ar, gi/ar[es</foreign>], Lat. <tr opt="n" TEIform="tr">vēr</tr>, Skt. <tr opt="n" TEIform="tr">vasantas</tr>, Lith. <tr opt="n" TEIform="tr">vasara</tr> 'summer'.)</sense>
             </entryFree>
             <entryFree id="n29866"
                        key="e)/ar2"
@@ -71828,7 +71828,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">Theol.Ar.</title>
                         <biblScope TEIform="biblScope">58</biblScope>
                      </bibl>
-                  </cit>. (This word and its cognates (e.g. <foreign lang="greek" TEIform="foreign">e(kathbele/ths</foreign>), although connected by Greek writers with <foreign lang="greek" TEIform="foreign">e(ka/s,</foreign> may have originally contained the stem <foreign lang="greek" TEIform="foreign">e(k</foreign>ṇ<itype lang="greek" opt="n" TEIform="itype">t</itype>-(cf. <foreign lang="greek" TEIform="foreign">e(kw/n</foreign>) 'at will'; for the formation of <foreign lang="greek" TEIform="foreign">veka(t)-vergo/s,</foreign> cf. <foreign lang="greek" TEIform="foreign">gunai(k)-manh/s.</foreign>)</sense>
+                  </cit>. (This word and its cognates (e.g. <foreign lang="greek" TEIform="foreign">e(kathbele/ths</foreign>), although connected by Greek writers with <foreign lang="greek" TEIform="foreign">e(ka/s,</foreign> may have originally contained the stem <foreign lang="greek" TEIform="foreign">e(k</foreign>n̥<itype lang="greek" opt="n" TEIform="itype">t</itype>-(cf. <foreign lang="greek" TEIform="foreign">e(kw/n</foreign>) 'at will'; for the formation of <foreign lang="greek" TEIform="foreign">veka(t)-vergo/s,</foreign> cf. <foreign lang="greek" TEIform="foreign">gunai(k)-manh/s.</foreign>)</sense>
             </entryFree>
             <entryFree id="n31579"
                        key="e(/kaqen"
@@ -74157,7 +74157,7 @@ Preamble and TEI header for loose SGML LSJ.
                         TEIform="bibl">
                      <author TEIform="author">Il.</author>
                      <biblScope TEIform="biblScope">2.510</biblScope>
-                  </bibl>, etc.: in compds. freq. loosely for <tr opt="n" TEIform="tr">very many.</tr> (Dissim. from <tr opt="n" TEIform="tr">sém [kcirc ]ṃtóm,</tr> cf. <foreign lang="greek" TEIform="foreign">ei(=s</foreign> and Lat. <tr opt="n" TEIform="tr">centum,</tr> Lith. <tr opt="n" TEIform="tr">ši[mtilde]tas,</tr> etc.)</sense>
+                  </bibl>, etc.: in compds. freq. loosely for <tr opt="n" TEIform="tr">very many.</tr> (Dissim. from <tr opt="n" TEIform="tr">sém [kcirc ]m̥tóm,</tr> cf. <foreign lang="greek" TEIform="foreign">ei(=s</foreign> and Lat. <tr opt="n" TEIform="tr">centum,</tr> Lith. <tr opt="n" TEIform="tr">ši[mtilde]tas,</tr> etc.)</sense>
             </entryFree>
             <entryFree id="n31643"
                        key="e(katondeka/rouros"
@@ -140627,7 +140627,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <title TEIform="title">IG</title>
                      <biblScope TEIform="biblScope">5(2).125</biblScope>
                   </bibl> (Tegea, <date TEIform="date">ii A.D.</date>). (<foreign lang="greek" TEIform="foreign">-fos</foreign> as in <foreign lang="greek" TEIform="foreign">e)/ri-fos</foreign>, etc., <foreign lang="greek" TEIform="foreign">e)la-</foreign> from <foreign lang="greek" TEIform="foreign">e)l</foreign>
-                  <tr opt="n" TEIform="tr">ṇ</tr>-, cf. <foreign lang="greek" TEIform="foreign">e)llo/s</foreign> (from <foreign lang="greek" TEIform="foreign">*e)lno/s</foreign>), Lith. <tr opt="n" TEIform="tr">élnis</tr> 'stag'.)</sense>
+                  <tr opt="n" TEIform="tr">n̥</tr>-, cf. <foreign lang="greek" TEIform="foreign">e)llo/s</foreign> (from <foreign lang="greek" TEIform="foreign">*e)lno/s</foreign>), Lith. <tr opt="n" TEIform="tr">élnis</tr> 'stag'.)</sense>
             </entryFree>
             <entryFree id="n33478"
                        key="e)lafo/skordon"

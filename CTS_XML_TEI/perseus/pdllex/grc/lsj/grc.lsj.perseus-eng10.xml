@@ -23964,7 +23964,7 @@ Preamble and TEI header for loose SGML LSJ.
                         TEIform="bibl">
                      <biblScope TEIform="biblScope">4.322</biblScope>
                   </bibl>. (Fr. <foreign lang="greek" TEIform="foreign">i(k-a^nv-w, i(k-</foreign>
-                  <tr opt="n" TEIform="tr">ṇ</tr>
+                  <tr opt="n" TEIform="tr">n̥</tr>
                   <foreign lang="greek" TEIform="foreign">v-w</foreign> (cf. <foreign lang="greek" TEIform="foreign">i(kne/omai</foreign>); <gramGrp opt="n" TEIform="gramGrp">
                      <gram type="dialect" opt="n" TEIform="gram">Aeol.</gram>
                   </gramGrp> 

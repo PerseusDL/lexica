@@ -132901,7 +132901,7 @@ Preamble and TEI header for loose SGML LSJ.
                         default="NO"
                         TEIform="bibl">
                      <biblScope TEIform="biblScope">1.121</biblScope>
-                  </bibl>. (*<foreign lang="greek" TEIform="foreign">p</foreign>ṇ<itype lang="greek" opt="n" TEIform="itype">qskw</itype>, <tns opt="n" TEIform="tns">fut.</tns> 
+                  </bibl>. (*<foreign lang="greek" TEIform="foreign">p</foreign>n̥<itype lang="greek" opt="n" TEIform="itype">qskw</itype>, <tns opt="n" TEIform="tns">fut.</tns> 
                   <foreign lang="greek" TEIform="foreign">*pe/nq-somai</foreign>, cf. <foreign lang="greek" TEIform="foreign">pe/nqos</foreign>.)</sense>
             </entryFree>
             <entryFree id="n79984"
@@ -141591,7 +141591,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl> : regul. forms <foreign lang="greek" TEIform="foreign">pa^xu/teros, pa^xu/tatos</foreign> (v. supr.). (I.-<bibl default="NO" TEIform="bibl">
                      <author TEIform="author">E.</author>
                   </bibl> 
-                  <tr opt="n" TEIform="tr">bhṇĝhú</tr>-, cf. Skt. <tr opt="n" TEIform="tr">bahús</tr>, Lett. <tr opt="n" TEIform="tr">biezs</tr> 'thick'.)</sense>
+                  <tr opt="n" TEIform="tr">bhn̥ĝhú</tr>-, cf. Skt. <tr opt="n" TEIform="tr">bahús</tr>, Lett. <tr opt="n" TEIform="tr">biezs</tr> 'thick'.)</sense>
             </entryFree>
             <entryFree id="n80182"
                        key="pa=xus2"
@@ -149288,7 +149288,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">P.</title>
                         <biblScope TEIform="biblScope">1.81</biblScope>
                      </bibl>
-                  </cit>. (<itype lang="greek" opt="n" TEIform="itype">per-v</itype><tr opt="n" TEIform="tr">ṛ</tr>-, <itype lang="greek" opt="n" TEIform="itype">per-v</itype><tr opt="n" TEIform="tr">ṇ</tr>-<foreign lang="greek" TEIform="foreign">t-</foreign>, cogn. with <foreign lang="greek" TEIform="foreign">pei/rw, po/ros</foreign>.)</sense>
+                  </cit>. (<itype lang="greek" opt="n" TEIform="itype">per-v</itype><tr opt="n" TEIform="tr">r̥</tr>-, <itype lang="greek" opt="n" TEIform="itype">per-v</itype><tr opt="n" TEIform="tr">n̥</tr>-<foreign lang="greek" TEIform="foreign">t-</foreign>, cogn. with <foreign lang="greek" TEIform="foreign">pei/rw, po/ros</foreign>.)</sense>
             </entryFree>
             <entryFree id="n80347"
                        key="pei/rasis"
@@ -161469,7 +161469,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <title TEIform="title">Epigr.Gr.</title>
                      <biblScope TEIform="biblScope">228.6</biblScope>
                   </bibl> (<placeName TEIform="placeName">Ephesus</placeName>). (Cf. <foreign lang="greek" TEIform="foreign">pei/somai</foreign> from <foreign lang="greek" TEIform="foreign">*pe/nq-somai</foreign>, <tns opt="n" TEIform="tns">fut.</tns> of <foreign lang="greek" TEIform="foreign">pa/sxw</foreign>, <tns opt="n" TEIform="tns">pf.</tns> 
-                  <foreign lang="greek" TEIform="foreign">pei/sonqa</foreign>, Lith. <tr opt="n" TEIform="tr">kenčiù</tr> 'suffer', <tr opt="n" TEIform="tr">pa-kantà</tr> 'patience'; <foreign lang="greek" TEIform="foreign">penq-</foreign> is reduced to <itype lang="greek" opt="n" TEIform="itype">p</itype>ṇ<foreign lang="greek" TEIform="foreign">q- </foreign>(<etym lang="greek" opt="n" TEIform="etym">paq-</etym>) in <foreign lang="greek" TEIform="foreign">ai)no-paqh/s</foreign>, etc.)</sense>
+                  <foreign lang="greek" TEIform="foreign">pei/sonqa</foreign>, Lith. <tr opt="n" TEIform="tr">kenčiù</tr> 'suffer', <tr opt="n" TEIform="tr">pa-kantà</tr> 'patience'; <foreign lang="greek" TEIform="foreign">penq-</foreign> is reduced to <itype lang="greek" opt="n" TEIform="itype">p</itype>n̥<foreign lang="greek" TEIform="foreign">q- </foreign>(<etym lang="greek" opt="n" TEIform="etym">paq-</etym>) in <foreign lang="greek" TEIform="foreign">ai)no-paqh/s</foreign>, etc.)</sense>
             </entryFree>
             <entryFree id="n80610"
                        key="peni/a"
@@ -341051,14 +341051,14 @@ Preamble and TEI header for loose SGML LSJ.
                      <author TEIform="author">Theoc.</author> 
                      <biblScope TEIform="biblScope">25.117</biblScope>
                   </bibl>: the older dat. of <foreign lang="greek" TEIform="foreign">polu/rrhn </foreign>(<etym lang="greek" opt="n" TEIform="etym">= *polu/-vrhn</etym>) is <foreign lang="greek" TEIform="foreign">polu/arni</foreign> (from *<foreign lang="greek" TEIform="foreign">polu/-v</foreign>
-                  <tr opt="n" TEIform="tr">ṛ</tr>
+                  <tr opt="n" TEIform="tr">r̥</tr>
                   <itype lang="greek" opt="n" TEIform="itype">ni</itype>) <bibl n="urn:cts:greekLit:tlg0012.tlg001.perseus-grc1:2:106"
                         default="NO"
                         TEIform="bibl">
                      <author TEIform="author">Il.</author>
                      <biblScope TEIform="biblScope">2.106</biblScope>
                   </bibl> (<foreign lang="greek" TEIform="foreign">-vrhn</foreign> is to <foreign lang="greek" TEIform="foreign">-v</foreign>
-                  <tr opt="n" TEIform="tr">ṛ</tr>
+                  <tr opt="n" TEIform="tr">r̥</tr>
                   <foreign lang="greek" TEIform="foreign">n-i</foreign> as <foreign lang="greek" TEIform="foreign">path/r</foreign> to <foreign lang="greek" TEIform="foreign">patr-i/</foreign>).</sense>
             </entryFree>
             <entryFree id="n85291"

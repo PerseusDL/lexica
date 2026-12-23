@@ -4871,7 +4871,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">VH</title>
                         <biblScope TEIform="biblScope">2.36</biblScope>
                      </bibl>
-                  </cit>. (<foreign lang="greek" TEIform="foreign">bṇqu/s,</foreign> cf. <foreign lang="greek" TEIform="foreign">be/nqos.</foreign>)</sense>
+                  </cit>. (<foreign lang="greek" TEIform="foreign">b</foreign>n̥<foreign lang="greek" TEIform="foreign">qu/s,</foreign> cf. <foreign lang="greek" TEIform="foreign">be/nqos.</foreign>)</sense>
             </entryFree>
             <entryFree id="n19083"
                        key="baqu/sarkos"
@@ -6706,7 +6706,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <title TEIform="title">Med.</title>
                      <biblScope TEIform="biblScope">209</biblScope>
                   </bibl> (lyr.).—The simple Verb is uncommon in later Gr. (For <foreign lang="greek" TEIform="foreign">ba/m</foreign>-<tr opt="n" TEIform="tr">y</tr>
-                  <itype lang="greek" opt="n" TEIform="itype">w,</itype> cf. Lat. <tr opt="n" TEIform="tr">venio,</tr> Skt. <tr opt="n" TEIform="tr">gamyáte</tr>; <foreign lang="greek" TEIform="foreign">ba/skw</foreign> corresponds to Skt. <tr opt="n" TEIform="tr">gácchati</tr> (<tr opt="n" TEIform="tr">g[uglide]ṃ-sk-</tr>); root <tr opt="n" TEIform="tr">g[uglide]em-</tr> in OHG. <tr opt="n" TEIform="tr">quëman</tr> 'come'; <foreign lang="greek" TEIform="foreign">e)/bhn, bh/somai</foreign> fr. root <tr opt="n" TEIform="tr">g[uglide]ā-,</tr> Skt. <tr opt="n" TEIform="tr">jigāti,</tr> 
+                  <itype lang="greek" opt="n" TEIform="itype">w,</itype> cf. Lat. <tr opt="n" TEIform="tr">venio,</tr> Skt. <tr opt="n" TEIform="tr">gamyáte</tr>; <foreign lang="greek" TEIform="foreign">ba/skw</foreign> corresponds to Skt. <tr opt="n" TEIform="tr">gácchati</tr> (<tr opt="n" TEIform="tr">g[uglide]m̥-sk-</tr>); root <tr opt="n" TEIform="tr">g[uglide]em-</tr> in OHG. <tr opt="n" TEIform="tr">quëman</tr> 'come'; <foreign lang="greek" TEIform="foreign">e)/bhn, bh/somai</foreign> fr. root <tr opt="n" TEIform="tr">g[uglide]ā-,</tr> Skt. <tr opt="n" TEIform="tr">jigāti,</tr> 
                   <tns opt="n" TEIform="tns">aor.</tns> 
                   <tr opt="n" TEIform="tr">ágāt.</tr>)</sense>
             </entryFree>
@@ -19464,7 +19464,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">Aut.</title>
                         <biblScope TEIform="biblScope">26.6</biblScope>
                      </bibl>
-                  </cit>. (<tr opt="n" TEIform="tr">g<hi rend="sup" TEIform="hi">u</hi>ṛr-u-</tr> from <tr opt="n" TEIform="tr">g<hi rend="sup" TEIform="hi">u</hi>[rmacr ]ṛ-u-,</tr> Skt. <tr opt="n" TEIform="tr">gurús</tr> 'heavy', Lat. <tr opt="n" TEIform="tr">gravis</tr> (from fem. <tr opt="n" TEIform="tr">gur[schwa]wī-</tr>), Goth. <tr opt="n" TEIform="tr">kaúrus</tr> 'heavy'.)</sense>
+                  </cit>. (<tr opt="n" TEIform="tr">g<hi rend="sup" TEIform="hi">u</hi>r̥r-u-</tr> from <tr opt="n" TEIform="tr">g<hi rend="sup" TEIform="hi">u</hi>r̥̄-u-,</tr> Skt. <tr opt="n" TEIform="tr">gurús</tr> 'heavy', Lat. <tr opt="n" TEIform="tr">gravis</tr> (from fem. <tr opt="n" TEIform="tr">gur[schwa]wī-</tr>), Goth. <tr opt="n" TEIform="tr">kaúrus</tr> 'heavy'.)</sense>
             </entryFree>
             <entryFree id="n19478"
                        key="barusarkos"
@@ -40358,7 +40358,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <author TEIform="author">Arist.</author>
                      <title TEIform="title">Fr.</title>
                      <biblScope TEIform="biblScope">148</biblScope>
-                  </bibl>. (<foreign lang="greek" TEIform="foreign">blap-&lt; mlap-</foreign> (<tr opt="n" TEIform="tr">mḷq[uglide]</tr>), cf. Skt. <tr opt="n" TEIform="tr">marcáyati</tr> 'injure', <tr opt="n" TEIform="tr">mṛktás</tr> 'wounded', Lat. <tr opt="n" TEIform="tr">mulco</tr> 'maltreat'.)</sense>
+                  </bibl>. (<foreign lang="greek" TEIform="foreign">blap-&lt; mlap-</foreign> (<tr opt="n" TEIform="tr">ml̥q[uglide]</tr>), cf. Skt. <tr opt="n" TEIform="tr">marcáyati</tr> 'injure', <tr opt="n" TEIform="tr">mṛktás</tr> 'wounded', Lat. <tr opt="n" TEIform="tr">mulco</tr> 'maltreat'.)</sense>
             </entryFree>
             <entryFree id="n20047"
                        key="bla/samon"

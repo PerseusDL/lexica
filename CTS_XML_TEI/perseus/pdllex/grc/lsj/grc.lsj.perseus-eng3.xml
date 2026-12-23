@@ -14067,7 +14067,7 @@ Preamble and TEI header for loose SGML LSJ.
                <orth extent="full" lang="greek" opt="n" TEIform="orth">gekaqa/:</orth> 
                <foreign lang="greek" TEIform="foreign">e(kou=sa</foreign>, <bibl default="NO" TEIform="bibl">
                   <author TEIform="author">Hsch.</author>
-               </bibl> (Prob. Cret. <foreign lang="greek" TEIform="foreign">ve/kaqqa &lt; vekṇt</foreign>-<sense id="n21768.0" n="A" level="1" opt="n" TEIform="sense">
+               </bibl> (Prob. Cret. <foreign lang="greek" TEIform="foreign">ve/kaqqa &lt; vek</foreign>n̥<foreign lang="greek" TEIform="foreign">t</foreign>-<sense id="n21768.0" n="A" level="1" opt="n" TEIform="sense">
                   <tr opt="n" TEIform="tr">y</tr>
                   <foreign lang="greek" TEIform="foreign">a^.</foreign>) <orth extent="full" lang="greek" opt="n" TEIform="orth">ge/kalon</orth> (i. e. <foreign lang="greek" TEIform="foreign">ve/khlon</foreign>)<foreign lang="greek" TEIform="foreign">: h(/suxon</foreign>, Id. <orth extent="full" lang="greek" opt="n" TEIform="orth">geka=sa</orth> (<itype lang="greek" opt="n" TEIform="itype">g</itype> 
                   <abbr TEIform="abbr">=</abbr>  
@@ -31399,7 +31399,7 @@ Preamble and TEI header for loose SGML LSJ.
                         TEIform="bibl">
                      <author TEIform="author">Theoc.</author>
                      <biblScope TEIform="biblScope">14.27</biblScope>
-                  </bibl>, etc. (<etym lang="greek" opt="n" TEIform="etym">gṇ-to</etym>): <tns opt="n" TEIform="tns">pf.</tns> 
+                  </bibl>, etc. (<etym lang="greek" opt="n" TEIform="etym">g</etym>n̥-<etym lang="greek" opt="n" TEIform="etym">to</etym>): <tns opt="n" TEIform="tns">pf.</tns> 
                   <cit TEIform="cit">
                      <quote lang="greek" TEIform="quote">ge/gona</quote> 
                      <bibl n="urn:cts:greekLit:tlg0012.tlg001.perseus-grc1:19:122"

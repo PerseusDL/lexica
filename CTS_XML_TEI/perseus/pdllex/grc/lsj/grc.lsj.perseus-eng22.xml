@@ -54647,7 +54647,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl> (Delph., <date TEIform="date">ii B.C.</date>). (Skt. <tr opt="n" TEIform="tr">caturthás</tr>, Lith. <tr opt="n" TEIform="tr">ketvi[rtilde]tas</tr>, Lat. <tr opt="n" TEIform="tr">quartus</tr>, etc.: l.-<bibl default="NO" TEIform="bibl">
                      <author TEIform="author">E.</author>
                   </bibl> 
-                  <tr opt="n" TEIform="tr">q[uglide]eturto-</tr> and <tr opt="n" TEIform="tr">q[uglide]et[uglide]ṛto-.</tr>)</sense>
+                  <tr opt="n" TEIform="tr">q[uglide]eturto-</tr> and <tr opt="n" TEIform="tr">q[uglide]et[uglide]r̥to-.</tr>)</sense>
             </entryFree>
             <entryFree id="n103299"
                        key="teta/sqhn"
@@ -54992,7 +54992,7 @@ Preamble and TEI header for loose SGML LSJ.
                   <tr opt="n" TEIform="tr">four</tr>, in compd. words. (I.-<bibl default="NO" TEIform="bibl">
                      <author TEIform="author">E.</author>
                   </bibl> 
-                  <tr opt="n" TEIform="tr">q[uglide]et[uglide]ṛ-.</tr>)</sense>
+                  <tr opt="n" TEIform="tr">q[uglide]et[uglide]r̥-.</tr>)</sense>
             </entryFree>
             <entryFree id="n103312"
                        key="tetra/axmon"

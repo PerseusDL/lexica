@@ -16574,7 +16574,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl>. (Cf. Lat. <tr opt="n" TEIform="tr">pr(a)e-hendo</tr>; root <foreign lang="greek" TEIform="foreign">xend-</foreign> in <foreign lang="greek" TEIform="foreign">xei/somai </foreign>(<etym lang="greek" opt="n" TEIform="etym">xend-s-</etym>) and <foreign lang="greek" TEIform="foreign">ke/xonda</foreign> (which shd. prob. be restored in <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Hom.</author>
                   </bibl>); <foreign lang="greek" TEIform="foreign">xa-n-d-a/nw</foreign> is formed from <foreign lang="greek" TEIform="foreign">e)/xadon </foreign>(<foreign lang="greek" TEIform="foreign">e)/x</foreign>
-                  <tr opt="n" TEIform="tr">ṇ</tr>
+                  <tr opt="n" TEIform="tr">n̥</tr>
                   <itype lang="greek" opt="n" TEIform="itype">don</itype>).)</sense>
             </entryFree>
             <entryFree id="n113318"
@@ -50161,7 +50161,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <author TEIform="author">Pl.</author>
                      <title TEIform="title">Ap.</title>
                      <biblScope TEIform="biblScope">36b</biblScope>
-                  </bibl>). (Cf. Skt. <tr opt="n" TEIform="tr">sahásram</tr> 'a thousand' (with prefix <tr opt="n" TEIform="tr">sa- = sṃ-</tr>); I.-<bibl default="NO" TEIform="bibl">
+                  </bibl>). (Cf. Skt. <tr opt="n" TEIform="tr">sahásram</tr> 'a thousand' (with prefix <tr opt="n" TEIform="tr">sa- = sm̥-</tr>); I.-<bibl default="NO" TEIform="bibl">
                      <author TEIform="author">E.</author>
                   </bibl> 
                   <tr opt="n" TEIform="tr">ĝheslo-, ĝheslio-.</tr>)</sense>

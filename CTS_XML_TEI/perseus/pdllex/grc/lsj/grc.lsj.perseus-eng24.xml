@@ -96736,7 +96736,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl>, <bibl n="urn:cts:greekLit:tlg0413.tlg001:1" default="NO" TEIform="bibl">
                      <author TEIform="author">Apollod.Gel.</author>
                      <biblScope TEIform="biblScope">1</biblScope>
-                  </bibl>.] (Orig. <foreign lang="greek" TEIform="foreign">frhvṛ,</foreign> gen. <foreign lang="greek" TEIform="foreign">frhvṇ<itype lang="greek" opt="n" TEIform="itype">tos</itype>,</foreign> cf. Arm. <tr opt="n" TEIform="tr">albiur</tr> 'well', Goth. and O<bibl default="NO" TEIform="bibl">
+                  </bibl>.] (Orig. <foreign lang="greek" TEIform="foreign">frhv</foreign>r̥, gen. <foreign lang="greek" TEIform="foreign">frhv</foreign>n̥<itype lang="greek" opt="n" TEIform="itype">tos</itype>, cf. Arm. <tr opt="n" TEIform="tr">albiur</tr> 'well', Goth. and O<bibl default="NO" TEIform="bibl">
                      <author TEIform="author">E.</author>
                   </bibl> 
                   <tr opt="n" TEIform="tr">brunna</tr> 'stream, burn', Lat. <tr opt="n" TEIform="tr">ferveo, defrutum.</tr>)</sense>

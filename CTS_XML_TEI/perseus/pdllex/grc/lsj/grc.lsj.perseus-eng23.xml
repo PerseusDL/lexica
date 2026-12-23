@@ -13889,7 +13889,7 @@ Preamble and TEI header for loose SGML LSJ.
                   <tr opt="n" TEIform="tr">woeter,</tr> O Norse <tr opt="n" TEIform="tr">vatn;</tr> I.-<bibl default="NO" TEIform="bibl">
                      <author TEIform="author">E.</author>
                   </bibl> 
-                  <tr opt="n" TEIform="tr">u(e)d-</tr> with suffix <tr opt="n" TEIform="tr">r</tr> alternating with <tr opt="n" TEIform="tr">n</tr> (<foreign lang="greek" TEIform="foreign">u(/d</foreign>-<tr opt="n" TEIform="tr">ṇ</tr>-<itype lang="greek" opt="n" TEIform="itype">tos</itype>): cogn. with Skt. <tr opt="n" TEIform="tr">u-ná-t-ti</tr> (root <tr opt="n" TEIform="tr">ud-</tr>), <per opt="n" TEIform="per">3</per>
+                  <tr opt="n" TEIform="tr">u(e)d-</tr> with suffix <tr opt="n" TEIform="tr">r</tr> alternating with <tr opt="n" TEIform="tr">n</tr> (<foreign lang="greek" TEIform="foreign">u(/d</foreign>-<tr opt="n" TEIform="tr">n̥</tr>-<itype lang="greek" opt="n" TEIform="itype">tos</itype>): cogn. with Skt. <tr opt="n" TEIform="tr">u-ná-t-ti</tr> (root <tr opt="n" TEIform="tr">ud-</tr>), <per opt="n" TEIform="per">3</per>
                   <number opt="n" TEIform="number">pl.</number> 
                   <tr opt="n" TEIform="tr">u-n-d-ánti</tr> 'moisten', cf. Lat. <tr opt="n" TEIform="tr">unda.</tr>)</sense>
             </entryFree>
@@ -15637,7 +15637,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <author TEIform="author">Hom.</author>
                   </bibl>, influenced by <foreign lang="greek" TEIform="foreign">qugatra/si, patra/si,</foreign> which have <itype lang="greek" opt="n" TEIform="itype">ra</itype> 
                   <abbr TEIform="abbr">=</abbr>  
-                  <tr opt="n" TEIform="tr">ṛ,</tr> cf. Skt. <tr opt="n" TEIform="tr">pitṛ[snull ]u</tr>); <cit TEIform="cit">
+                  <tr opt="n" TEIform="tr">r̥,</tr> cf. Skt. <tr opt="n" TEIform="tr">pitṛ[snull ]u</tr>); <cit TEIform="cit">
                      <quote lang="greek" TEIform="quote">u(e/essi</quote> 
                      <bibl default="NO" TEIform="bibl">
                         <title TEIform="title">IG</title>

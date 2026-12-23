@@ -11900,7 +11900,7 @@ Preamble and TEI header for loose SGML LSJ.
                         TEIform="bibl">
                      <author TEIform="author">Il.</author>
                      <biblScope TEIform="biblScope">4.2</biblScope>
-                  </bibl>. (From <tr opt="n" TEIform="tr">*dṃ-pedo- [dem-, dom-, dṃ-,</tr> 
+                  </bibl>. (From <tr opt="n" TEIform="tr">*dm̥-pedo- [dem-, dom-, dm̥-,</tr> 
                   <abbr TEIform="abbr">=</abbr>  house; expld. by <foreign lang="greek" TEIform="foreign">oi)=kos, e)rei/pion,</foreign> 
                   <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Hsch.</author>
@@ -12317,7 +12317,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <author TEIform="author">Luc.</author>
                      <title TEIform="title">Nec.</title>
                      <biblScope TEIform="biblScope">14</biblScope>
-                  </bibl>. (Perh. dissim. from *<foreign lang="greek" TEIform="foreign">dar-d</foreign>ṛ<itype lang="greek" opt="n" TEIform="itype">ptw</itype>, cf. <foreign lang="greek" TEIform="foreign">dre/pw.</foreign>)</sense>
+                  </bibl>. (Perh. dissim. from *<foreign lang="greek" TEIform="foreign">dar-d</foreign>r̥<itype lang="greek" opt="n" TEIform="itype">ptw</itype>, cf. <foreign lang="greek" TEIform="foreign">dre/pw.</foreign>)</sense>
             </entryFree>
             <entryFree id="n23466"
                        key="*dareiko/s"

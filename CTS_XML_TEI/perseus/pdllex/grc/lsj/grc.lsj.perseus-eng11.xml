@@ -62787,7 +62787,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">Anacreont.</title> 
                         <biblScope TEIform="biblScope">50.9</biblScope>
                      </bibl>
-                  </cit>. (Cf. Skt. <tr opt="n" TEIform="tr">śiras</tr>(neut.) 'head', gen. <tr opt="n" TEIform="tr">śīr[snull ]ṇás</tr>, abl. <tr opt="n" TEIform="tr">śīr[snull ]atás</tr>: <foreign lang="greek" TEIform="foreign">ka/rhna</foreign> (fr. <foreign lang="greek" TEIform="foreign">ka^ra^s-n-a</foreign>) and <foreign lang="greek" TEIform="foreign">kra/ata</foreign> (perh. fr. <itype lang="greek" opt="n" TEIform="itype">kra_s</itype>-ṇ-<itype lang="greek" opt="n" TEIform="itype">ta</itype>) are forms of this word, <xr opt="n" TEIform="xr">
+                  </cit>. (Cf. Skt. <tr opt="n" TEIform="tr">śiras</tr>(neut.) 'head', gen. <tr opt="n" TEIform="tr">śīr[snull ]ṇás</tr>, abl. <tr opt="n" TEIform="tr">śīr[snull ]atás</tr>: <foreign lang="greek" TEIform="foreign">ka/rhna</foreign> (fr. <foreign lang="greek" TEIform="foreign">ka^ra^s-n-a</foreign>) and <foreign lang="greek" TEIform="foreign">kra/ata</foreign> (perh. fr. <itype lang="greek" opt="n" TEIform="itype">kra_s</itype>-n̥-<itype lang="greek" opt="n" TEIform="itype">ta</itype>) are forms of this word, <xr opt="n" TEIform="xr">
                      <lbl opt="n" TEIform="lbl">v.</lbl> 
                      <ref targOrder="U" lang="greek" TEIform="ref">ka/rhnon, kra/s, krani/on</ref>
                   </xr>: cogn. with Lat. <tr opt="n" TEIform="tr">cerebrum</tr> (fr. <tr opt="n" TEIform="tr">ceres-ro-</tr>), ONorse <tr opt="n" TEIform="tr">hjarne</tr> 'brain', and prob. <foreign lang="greek" TEIform="foreign">ke/ras, ko/rsh</foreign>.)</sense>
@@ -64192,7 +64192,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl>. (I.-<bibl default="NO" TEIform="bibl">
                      <author TEIform="author">E.</author>
                   </bibl> 
-                  <tr opt="n" TEIform="tr">[kcirc ]ṛd-</tr>, cf. Lat. <tr opt="n" TEIform="tr">cor(d)-</tr>, Lith. <tr opt="n" TEIform="tr">širdis</tr> 'heart', etc.)</sense>
+                  <tr opt="n" TEIform="tr">[kcirc ]r̥d-</tr>, cf. Lat. <tr opt="n" TEIform="tr">cor(d)-</tr>, Lith. <tr opt="n" TEIform="tr">širdis</tr> 'heart', etc.)</sense>
             </entryFree>
             <entryFree id="n53291"
                        key="kardiako/s"
@@ -298857,7 +298857,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </cit>, <foreign lang="greek" TEIform="foreign">e)pikraa=nai: th=| kefalh=| e)pineu=sai, tele/sai</foreign> Id.), <gramGrp opt="n" TEIform="gramGrp">
                      <gram type="var" opt="n" TEIform="gram">contr.</gram>
                   </gramGrp> 
-                  <foreign lang="greek" TEIform="foreign">krai/nw, krh=nai</foreign>, etc. and by distraction <foreign lang="greek" TEIform="foreign">kraiai/nw, krhh=nai</foreign>, etc.: <foreign lang="greek" TEIform="foreign">kra_ai/nw</foreign> from <itype lang="greek" opt="n" TEIform="itype">kra_s</itype> -<tr opt="n" TEIform="tr">ṇ-y</tr>
+                  <foreign lang="greek" TEIform="foreign">krai/nw, krh=nai</foreign>, etc. and by distraction <foreign lang="greek" TEIform="foreign">kraiai/nw, krhh=nai</foreign>, etc.: <foreign lang="greek" TEIform="foreign">kra_ai/nw</foreign> from <itype lang="greek" opt="n" TEIform="itype">kra_s</itype> -<tr opt="n" TEIform="tr">n̥-y</tr>
                   <itype lang="greek" opt="n" TEIform="itype">w </itype>(<etym lang="greek" opt="n" TEIform="etym">ka/ra, kra/ata</etym>) <xr opt="n" TEIform="xr">
                      <lbl opt="n" TEIform="lbl">=</lbl> 
                      <ref targOrder="U" lang="greek" TEIform="ref">kefalaio/w</ref>
@@ -305612,7 +305612,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </gramGrp>, as <foreign lang="greek" TEIform="foreign">ka/rtos, ka/rtistos, kartu/nw</foreign>, but in <foreign lang="greek" TEIform="foreign">kratero/s</foreign> and <foreign lang="greek" TEIform="foreign">kartero/s</foreign> the reverse holds, <xr opt="n" TEIform="xr">
                      <lbl opt="n" TEIform="lbl">v.</lbl> 
                      <ref targOrder="U" lang="greek" TEIform="ref">kratero/s</ref>
-                  </xr> fin.; <foreign lang="greek" TEIform="foreign">krate/w, kratu/s</foreign> have no form <foreign lang="greek" TEIform="foreign">kart-. </foreign>(<itype lang="greek" opt="n" TEIform="itype">krat</itype>- and <itype lang="greek" opt="n" TEIform="itype">kart</itype>- from <foreign lang="greek" TEIform="foreign">kṛt</foreign>-, weak form of <itype lang="greek" opt="n" TEIform="itype">kret</itype>-, cf. <foreign lang="greek" TEIform="foreign">kre/tos, kre/sswn</foreign>.)</sense>
+                  </xr> fin.; <foreign lang="greek" TEIform="foreign">krate/w, kratu/s</foreign> have no form <foreign lang="greek" TEIform="foreign">kart-. </foreign>(<itype lang="greek" opt="n" TEIform="itype">krat</itype>- and <itype lang="greek" opt="n" TEIform="itype">kart</itype>- from <foreign lang="greek" TEIform="foreign">k</foreign>r̥<foreign lang="greek" TEIform="foreign">t</foreign>-, weak form of <itype lang="greek" opt="n" TEIform="itype">kret</itype>-, cf. <foreign lang="greek" TEIform="foreign">kre/tos, kre/sswn</foreign>.)</sense>
             </entryFree>
             <entryFree id="n59742"
                        key="krato/s2"
