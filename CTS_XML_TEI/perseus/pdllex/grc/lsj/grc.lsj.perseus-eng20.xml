@@ -31192,7 +31192,7 @@ Preamble and TEI header for loose SGML LSJ.
                <orth extent="full" lang="greek" opt="n" TEIform="orth">r(u/skomai</orth>, <sense id="n92859.0" n="A" level="1" opt="n" TEIform="sense">
                   <xr opt="n" TEIform="xr">
                      <lbl opt="n" TEIform="lbl">v.</lbl> 
-                     <ref targOrder="U" lang="greek" TEIform="ref">)ru/w</ref>
+                     <ref targOrder="U" lang="greek" TEIform="ref">e)ru/w</ref>
                   </xr> (B). <orth extent="full" lang="greek" opt="n" TEIform="orth">r(usmo/s</orth>, <orth extent="full" lang="greek" opt="n" TEIform="orth">r(usmo/w</orth>, <xr opt="n" TEIform="xr">
                      <lbl opt="n" TEIform="lbl">v.</lbl> 
                      <ref targOrder="U" lang="greek" TEIform="ref">r(uqmo/s, r(uqmo/w</ref>

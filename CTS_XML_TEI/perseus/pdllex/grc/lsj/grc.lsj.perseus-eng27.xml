@@ -7159,7 +7159,7 @@ Preamble and TEI header for loose SGML LSJ.
                      </bibl>
                   </cit> l. c. has perh. replaced <foreign lang="greek" TEIform="foreign">kat' *a)/volka</foreign> which may have been an old <gramGrp opt="n" TEIform="gramGrp">
                      <gram type="dialect" opt="n" TEIform="gram">Aeol.</gram>
-                  </gramGrp> form (<etym lang="greek" opt="n" TEIform="etym">a)vḷka</etym>).)</sense>
+                  </gramGrp> form (<etym lang="greek" opt="n" TEIform="etym">a)v</etym>l̥<etym lang="greek" opt="n" TEIform="etym">ka</etym>).)</sense>
             </entryFree>
             <pb n="2033" TEIform="pb"/>
             <entryFree id="n116167"
@@ -13834,7 +13834,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">R.</title>
                         <biblScope TEIform="biblScope">474d</biblScope>
                      </bibl>
-                  </cit>; <foreign lang="greek" TEIform="foreign">ou)k e)nw(/.,</foreign> 
+                  </cit>; <foreign lang="greek" TEIform="foreign">ou)k e)n w(/.,</foreign> 
                   <xr opt="n" TEIform="xr">
                      <lbl opt="n" TEIform="lbl">=</lbl> 
                      <ref targOrder="U" lang="greek" TEIform="ref">presbu/teros</ref>

@@ -9062,7 +9062,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">OC</title>
                         <biblScope TEIform="biblScope">1512</biblScope>
                      </bibl>
-                  </cit> (prob. for <foreign lang="greek" TEIform="foreign">shma/twn</foreign>)<foreign lang="greek" TEIform="foreign">; yeu/dei h( )pi/noia th\n gnw/mhn</foreign> afterthought <tr opt="n" TEIform="tr">gives</tr> opinion <tr opt="n" TEIform="tr">the lie,</tr> 
+                  </cit> (prob. for <foreign lang="greek" TEIform="foreign">shma/twn</foreign>)<foreign lang="greek" TEIform="foreign">; yeu/dei h( 'pi/noia th\n gnw/mhn</foreign> afterthought <tr opt="n" TEIform="tr">gives</tr> opinion <tr opt="n" TEIform="tr">the lie,</tr> 
                   <bibl n="urn:cts:greekLit:tlg0011.tlg002.perseus-grc1:389"
                         default="NO"
                         TEIform="bibl">
@@ -16360,7 +16360,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl> 
                   <foreign lang="greek" TEIform="foreign">yoi/a</foreign>)<foreign lang="greek" TEIform="foreign">; yu/ai</foreign> 
                   <title TEIform="title">Ps.</title> l.c. (corrupted to <foreign lang="greek" TEIform="foreign">yuxh/</foreign>): acc. pl. <foreign lang="greek" TEIform="foreign">yo/as</foreign> in Bilabel <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">*)Oyart.</quote> 
+                     <quote lang="greek" TEIform="quote">*)oyart.</quote> 
                      <bibl n="urn:cts:greekLit:tlg0402.tlg001:p.11"
                            default="NO"
                            TEIform="bibl">

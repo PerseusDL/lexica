@@ -961,7 +961,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <author TEIform="author">Luc.</author> 
                      <title TEIform="title">Dom.</title>
                      <biblScope TEIform="biblScope">11</biblScope>
-                  </bibl>. (<itype lang="greek" opt="n" TEIform="itype">ves</itype>ṛ-, cf. <foreign lang="greek" TEIform="foreign">ge/ar, gi/ar[es</foreign>], Lat. <tr opt="n" TEIform="tr">vēr</tr>, Skt. <tr opt="n" TEIform="tr">vasantas</tr>, Lith. <tr opt="n" TEIform="tr">vasara</tr> 'summer'.)</sense>
+                  </bibl>. (<itype lang="greek" opt="n" TEIform="itype">ves</itype>r̥-, cf. <foreign lang="greek" TEIform="foreign">ge/ar, gi/ar[es</foreign>], Lat. <tr opt="n" TEIform="tr">vēr</tr>, Skt. <tr opt="n" TEIform="tr">vasantas</tr>, Lith. <tr opt="n" TEIform="tr">vasara</tr> 'summer'.)</sense>
             </entryFree>
             <entryFree id="n29866"
                        key="e)/ar2"
@@ -52539,7 +52539,7 @@ Preamble and TEI header for loose SGML LSJ.
                         TEIform="bibl">
                      <author TEIform="author">Hdt.</author>
                      <biblScope TEIform="biblScope">6.57</biblScope>
-                  </bibl>; <foreign lang="greek" TEIform="foreign">ei). B<itype lang="greek" opt="n" TEIform="itype">i/os</itype>
+                  </bibl>; <foreign lang="greek" TEIform="foreign">ei). <itype lang="greek" opt="n" TEIform="itype">bi/os</itype>
                   </foreign> 
                   <bibl n="urn:cts:greekLit:tlg1595.tlg241:p.20J"
                         default="NO"
@@ -63110,7 +63110,7 @@ Preamble and TEI header for loose SGML LSJ.
                <foreign lang="greek" TEIform="foreign">-h/sw</foreign>: <tns opt="n" TEIform="tns">aor.</tns> 
                <foreign lang="greek" TEIform="foreign">-h=ka</foreign>:—<sense id="n31382.0" n="A" level="1" opt="n" TEIform="sense">
                   <tr opt="n" TEIform="tr">sendinto,</tr> 
-                  <foreign lang="greek" TEIform="foreign">e)s th\n [li/mnhn] ei). to\u(/dwr,</foreign> of rivers, <bibl n="urn:cts:greekLit:tlg0016.tlg001.perseus-grc1:7:109"
+                  <foreign lang="greek" TEIform="foreign">e)s th\n [li/mnhn] ei). to\ u(/dwr,</foreign> of rivers, <bibl n="urn:cts:greekLit:tlg0016.tlg001.perseus-grc1:7:109"
                         default="NO"
                         TEIform="bibl">
                      <author TEIform="author">Hdt.</author>
@@ -71828,7 +71828,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">Theol.Ar.</title>
                         <biblScope TEIform="biblScope">58</biblScope>
                      </bibl>
-                  </cit>. (This word and its cognates (e.g. <foreign lang="greek" TEIform="foreign">e(kathbele/ths</foreign>), although connected by Greek writers with <foreign lang="greek" TEIform="foreign">e(ka/s,</foreign> may have originally contained the stem <foreign lang="greek" TEIform="foreign">e(k</foreign>ṇ<itype lang="greek" opt="n" TEIform="itype">t</itype>-(cf. <foreign lang="greek" TEIform="foreign">e(kw/n</foreign>) 'at will'; for the formation of <foreign lang="greek" TEIform="foreign">veka(t)-vergo/s,</foreign> cf. <foreign lang="greek" TEIform="foreign">gunai(k)-manh/s.</foreign>)</sense>
+                  </cit>. (This word and its cognates (e.g. <foreign lang="greek" TEIform="foreign">e(kathbele/ths</foreign>), although connected by Greek writers with <foreign lang="greek" TEIform="foreign">e(ka/s,</foreign> may have originally contained the stem <foreign lang="greek" TEIform="foreign">e(k</foreign>n̥<itype lang="greek" opt="n" TEIform="itype">t</itype>-(cf. <foreign lang="greek" TEIform="foreign">e(kw/n</foreign>) 'at will'; for the formation of <foreign lang="greek" TEIform="foreign">veka(t)-vergo/s,</foreign> cf. <foreign lang="greek" TEIform="foreign">gunai(k)-manh/s.</foreign>)</sense>
             </entryFree>
             <entryFree id="n31579"
                        key="e(/kaqen"
@@ -73473,7 +73473,7 @@ Preamble and TEI header for loose SGML LSJ.
                <orth extent="full" lang="greek" opt="n" TEIform="orth">*(eka^th/sion</orth>, <gen lang="greek" opt="n" TEIform="gen">to/</gen>, <sense id="n31617.0" n="A" level="1" opt="n" TEIform="sense">
                   <xr opt="n" TEIform="xr">
                      <lbl opt="n" TEIform="lbl">=</lbl> 
-                     <ref targOrder="U" lang="greek" TEIform="ref">(*eka/taion</ref>
+                     <ref targOrder="U" lang="greek" TEIform="ref">*(eka/taion</ref>
                   </xr>, <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Plu.</author>
                      <biblScope TEIform="biblScope">2.193f</biblScope>
@@ -74157,7 +74157,7 @@ Preamble and TEI header for loose SGML LSJ.
                         TEIform="bibl">
                      <author TEIform="author">Il.</author>
                      <biblScope TEIform="biblScope">2.510</biblScope>
-                  </bibl>, etc.: in compds. freq. loosely for <tr opt="n" TEIform="tr">very many.</tr> (Dissim. from <tr opt="n" TEIform="tr">sém [kcirc ]ṃtóm,</tr> cf. <foreign lang="greek" TEIform="foreign">ei(=s</foreign> and Lat. <tr opt="n" TEIform="tr">centum,</tr> Lith. <tr opt="n" TEIform="tr">ši[mtilde]tas,</tr> etc.)</sense>
+                  </bibl>, etc.: in compds. freq. loosely for <tr opt="n" TEIform="tr">very many.</tr> (Dissim. from <tr opt="n" TEIform="tr">sém [kcirc ]m̥tóm,</tr> cf. <foreign lang="greek" TEIform="foreign">ei(=s</foreign> and Lat. <tr opt="n" TEIform="tr">centum,</tr> Lith. <tr opt="n" TEIform="tr">ši[mtilde]tas,</tr> etc.)</sense>
             </entryFree>
             <entryFree id="n31643"
                        key="e(katondeka/rouros"
@@ -91699,8 +91699,8 @@ Preamble and TEI header for loose SGML LSJ.
                        TEIform="entryFree">
                <orth extent="full" lang="greek" opt="n" TEIform="orth">e)kkatei=don</orth>, <tns opt="n" TEIform="tns">aor.</tns> with no <tns opt="n" TEIform="tns">pres.</tns> 
                <foreign lang="greek" TEIform="foreign">e)kkaqora/w</foreign> in use, <sense id="n32122.0" n="A" level="1" opt="n" TEIform="sense">
-                  <tr opt="n" TEIform="tr">look down from,</tr> II<cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">erga/mou e)kkatidw/n</quote> 
+                  <tr opt="n" TEIform="tr">look down from,</tr> <cit TEIform="cit">
+                     <quote lang="greek" TEIform="quote">*perga/mou e)kkatidw/n</quote> 
                      <bibl n="urn:cts:greekLit:tlg0012.tlg001.perseus-grc1:4:508"
                            default="NO"
                            TEIform="bibl">
@@ -135715,7 +135715,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <biblScope TEIform="biblScope">28</biblScope>
                   </bibl>; but </sense>
                <sense n="II" id="n33341.1" level="2" opt="n" TEIform="sense"> 
-                  <foreign lang="greek" TEIform="foreign">e)laio/komos, <itype lang="greek" opt="n" TEIform="itype">on</itype>, </foreign>(<etym lang="greek" opt="n" TEIform="etym">ko/mh</etym>) <tr opt="n" TEIform="tr">olive-clad</tr>, <foreign lang="greek" TEIform="foreign">M<itype lang="greek" opt="n" TEIform="itype">araqw/n</itype>
+                  <foreign lang="greek" TEIform="foreign">e)laio/komos, <itype lang="greek" opt="n" TEIform="itype">on</itype>, </foreign>(<etym lang="greek" opt="n" TEIform="etym">ko/mh</etym>) <tr opt="n" TEIform="tr">olive-clad</tr>, <foreign lang="greek" TEIform="foreign"><itype lang="greek" opt="n" TEIform="itype">*maraqw/n</itype>
                   </foreign> 
                   <bibl n="urn:cts:greekLit:tlg2045.tlg001.perseus-grc1:13:184"
                         default="NO"
@@ -140627,7 +140627,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <title TEIform="title">IG</title>
                      <biblScope TEIform="biblScope">5(2).125</biblScope>
                   </bibl> (Tegea, <date TEIform="date">ii A.D.</date>). (<foreign lang="greek" TEIform="foreign">-fos</foreign> as in <foreign lang="greek" TEIform="foreign">e)/ri-fos</foreign>, etc., <foreign lang="greek" TEIform="foreign">e)la-</foreign> from <foreign lang="greek" TEIform="foreign">e)l</foreign>
-                  <tr opt="n" TEIform="tr">ṇ</tr>-, cf. <foreign lang="greek" TEIform="foreign">e)llo/s</foreign> (from <foreign lang="greek" TEIform="foreign">*e)lno/s</foreign>), Lith. <tr opt="n" TEIform="tr">élnis</tr> 'stag'.)</sense>
+                  <tr opt="n" TEIform="tr">n̥</tr>-, cf. <foreign lang="greek" TEIform="foreign">e)llo/s</foreign> (from <foreign lang="greek" TEIform="foreign">*e)lno/s</foreign>), Lith. <tr opt="n" TEIform="tr">élnis</tr> 'stag'.)</sense>
             </entryFree>
             <entryFree id="n33478"
                        key="e)lafo/skordon"
@@ -201612,7 +201612,7 @@ Preamble and TEI header for loose SGML LSJ.
                         TEIform="bibl">
                      <author TEIform="author">Th.</author>
                      <biblScope TEIform="biblScope">1.70</biblScope>
-                  </bibl>; <foreign lang="greek" TEIform="foreign">tou/tou e)ndea= e)fai/neto</foreign> (sc. <foreign lang="greek" TEIform="foreign">ta(\ pra/gmata</foreign>) their power was <tr opt="n" TEIform="tr">unequal to</tr> the purpose, ib.<bibl n="urn:cts:greekLit:tlg0003.tlg001.perseus-grc1:102"
+                  </bibl>; <foreign lang="greek" TEIform="foreign">tou/tou e)ndea= e)fai/neto</foreign> (sc. <foreign lang="greek" TEIform="foreign">ta\ pra/gmata</foreign>) their power was <tr opt="n" TEIform="tr">unequal to</tr> the purpose, ib.<bibl n="urn:cts:greekLit:tlg0003.tlg001.perseus-grc1:102"
                         default="NO"
                         TEIform="bibl">
                      <biblScope TEIform="biblScope">102</biblScope>
@@ -215601,7 +215601,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">Lyr.Adesp.</title>
                         <biblScope TEIform="biblScope">132</biblScope>
                      </bibl>
-                  </cit>: c. gen., <foreign lang="greek" TEIform="foreign">h)=sqa e). *Ou)raniw/nwn</foreign> 
+                  </cit>: c. gen., <foreign lang="greek" TEIform="foreign">h)=sqa e). *ou)raniw/nwn</foreign> 
                   <tr opt="n" TEIform="tr">below</tr> them, <bibl n="urn:cts:greekLit:tlg0012.tlg001.perseus-grc1:5:898"
                         default="NO"
                         TEIform="bibl">
@@ -222846,10 +222846,11 @@ Preamble and TEI header for loose SGML LSJ.
                         <biblScope TEIform="biblScope">4.155b</biblScope>
                      </bibl>
                   </cit>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">xro/nos PMasp.</quote> 
+                     <quote lang="greek" TEIform="quote">xro/nos</quote> 
                      <bibl n="urn:cts:greekLit:tlg2003.tlg001:159:20"
                            default="NO"
                            TEIform="bibl">
+                        <title TEIform="title">PMasp.</title>
                         <biblScope TEIform="biblScope">159.20</biblScope>
                      </bibl>
                   </cit> 
@@ -235985,7 +235986,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <author TEIform="author">Luc.</author>
                      <title TEIform="title">Nec.</title>
                      <biblScope TEIform="biblScope">8</biblScope>
-                  </bibl>; <foreign lang="greek" TEIform="foreign">o(tih/ se . . *(hrakle/a )neskeu/asa</foreign> 
+                  </bibl>; <foreign lang="greek" TEIform="foreign">o(tih/ se . . *(hrakle/a 'neskeu/asa</foreign> 
                   <tr opt="n" TEIform="tr">dressed</tr> you <tr opt="n" TEIform="tr">up</tr> as Hercules, prob.l.in <bibl n="urn:cts:greekLit:tlg0019.tlg009.perseus-grc1:523"
                         default="NO"
                         TEIform="bibl">
@@ -237864,7 +237865,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <author TEIform="author">Ph.</author>
                      <biblScope TEIform="biblScope">1.661</biblScope>
                   </bibl>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">e)nesfrh/gissen )/*erws ei)ko/na be/nqei+ sh=s kradi/hs</quote> 
+                     <quote lang="greek" TEIform="quote">e)nesfrh/gissen *)/erws ei)ko/na be/nqei+ sh=s kradi/hs</quote> 
                      <bibl default="NO" TEIform="bibl">
                         <title TEIform="title">AP</title>
                         <biblScope TEIform="biblScope">5.273</biblScope>
@@ -240107,7 +240108,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </cit>:—<gramGrp opt="n" TEIform="gramGrp">
                      <gram type="voice" opt="n" TEIform="gram">Med.</gram>
                   </gramGrp>, <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">*)iqa/khn e)netei/nato . . (/*omhros w)|dh=|sin</quote> 
+                     <quote lang="greek" TEIform="quote">*)iqa/khn e)netei/nato . . *(/omhros w)|dh=|sin</quote> 
                      <bibl n="urn:cts:greekLit:tlg0213.tlg001:7:29"
                            default="NO"
                            TEIform="bibl">
@@ -278637,7 +278638,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <biblScope TEIform="biblScope">2.7</biblScope>
                      </bibl>
                   </cit>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">Bi/on au)tou= pa/nta e)ceta/sw</quote> 
+                     <quote lang="greek" TEIform="quote">bi/on au)tou= pa/nta e)ceta/sw</quote> 
                      <bibl n="urn:cts:greekLit:tlg0014.tlg021.perseus-grc1:21"
                            default="NO"
                            TEIform="bibl">
@@ -310727,7 +310728,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl>,<bibl n="urn:cts:greekLit:tlg0018.tlg001:175" default="NO" TEIform="bibl">
                      <biblScope TEIform="biblScope">175</biblScope>
                   </bibl>, al.; <tr opt="n" TEIform="tr">continuous,</tr> 
-                  <foreign lang="greek" TEIform="foreign">B<itype lang="greek" opt="n" TEIform="itype">oh/</itype>
+                  <foreign lang="greek" TEIform="foreign"><itype lang="greek" opt="n" TEIform="itype">boh/</itype>
                   </foreign> 
                   <bibl n="urn:cts:greekLit:tlg0015.tlg001:2:7:6"
                         default="NO"
@@ -313317,7 +313318,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl>, <bibl n="urn:cts:greekLit:tlg0062.tlg059:4" default="NO" TEIform="bibl">
                      <title TEIform="title">Apol.</title>
                      <biblScope TEIform="biblScope">4</biblScope>
-                  </bibl>; [<foreign lang="greek" TEIform="foreign">B<itype lang="greek" opt="n" TEIform="itype">i/on</itype>
+                  </bibl>; [<foreign lang="greek" TEIform="foreign"><itype lang="greek" opt="n" TEIform="itype">bi/on</itype>
                   </foreign>] Men.Rh.<bibl n="urn:cts:greekLit:tlg0062.tlg059:p.376S"
                         default="NO"
                         TEIform="bibl">
@@ -384133,7 +384134,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl>. </sense>
                <sense n="II" id="n39850.3" level="2" opt="n" TEIform="sense">. as <pos opt="n" TEIform="pos">Adj.</pos>, <tr opt="n" TEIform="tr">assisting, aiding</tr>, c. dat. pers.,<foreign lang="greek" TEIform="foreign">*)afrodi/th h)=lqen</foreign> 
                   <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">)/*arh| e)pi/kouros</quote> 
+                     <quote lang="greek" TEIform="quote">*)/arh| e)pi/kouros</quote> 
                      <bibl n="urn:cts:greekLit:tlg0012.tlg001.perseus-grc1:21:431"
                            default="NO"
                            TEIform="bibl">
@@ -458520,7 +458521,7 @@ Preamble and TEI header for loose SGML LSJ.
                      </bibl>
                   </cit>, etc.:—<gramGrp opt="n" TEIform="gramGrp">
                      <gram type="voice" opt="n" TEIform="gram">Pass.</gram>
-                  </gramGrp>, <tr opt="n" TEIform="tr">to be built ṇear,</tr> 
+                  </gramGrp>, <tr opt="n" TEIform="tr">to be built near,</tr> 
                   <cit TEIform="cit">
                      <quote lang="greek" TEIform="quote">tei=xos e)pi\ th=| *salw/nh| -isme/non</quote> 
                      <bibl n="urn:cts:greekLit:tlg0385.tlg001:56:12"
@@ -480046,7 +480047,7 @@ Preamble and TEI header for loose SGML LSJ.
                        opt="n"
                        TEIform="entryFree">
                <orth extent="suff" lang="greek" opt="n" TEIform="orth">e)req-iste/on</orth>, <sense id="n42260.0" n="A" level="1" opt="n" TEIform="sense">
-                  <tr opt="n" TEIform="tr">oṇe must irritate,</tr> 
+                  <tr opt="n" TEIform="tr">one must irritate,</tr> 
                   <bibl n="urn:cts:greekLit:tlg0059.tlg031:89b" default="NO" TEIform="bibl">
                      <author TEIform="author">Pl.</author>
                      <title TEIform="title">Ti.</title>
@@ -596998,7 +596999,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">Lg.</title>
                         <biblScope TEIform="biblScope">717c</biblScope>
                      </bibl>
-                  </cit>; <foreign lang="greek" TEIform="foreign">eu)fhmi/a )<itype lang="greek" opt="n" TEIform="itype">stw</itype>, eu)fhmi/a 'stw</foreign>, as a proclamation of <tr opt="n" TEIform="tr">silence</tr> before a prayer, <bibl n="urn:cts:greekLit:tlg0019.tlg008.perseus-grc1:295"
+                  </cit>; <foreign lang="greek" TEIform="foreign">eu)fhmi/a <itype lang="greek" opt="n" TEIform="itype">'stw</itype>, eu)fhmi/a 'stw</foreign>, as a proclamation of <tr opt="n" TEIform="tr">silence</tr> before a prayer, <bibl n="urn:cts:greekLit:tlg0019.tlg008.perseus-grc1:295"
                         default="NO"
                         TEIform="bibl">
                      <author TEIform="author">Ar.</author> 

@@ -11808,9 +11808,9 @@ Preamble and TEI header for loose SGML LSJ.
                      <title TEIform="title">Sc.</title>
                      <biblScope TEIform="biblScope">165</biblScope>
                   </bibl>. (<itype lang="greek" opt="n" TEIform="itype">qaum</itype>
-                  <tr opt="n" TEIform="tr">ṇ</tr>
+                  <tr opt="n" TEIform="tr">n̥-</tr>
                   <foreign lang="greek" TEIform="foreign">to/s</foreign> fr. <foreign lang="greek" TEIform="foreign">qaumai/nw </foreign>(<itype lang="greek" opt="n" TEIform="itype">qaum</itype>
-                  <tr opt="n" TEIform="tr">ṇ-y</tr>
+                  <tr opt="n" TEIform="tr">n̥-y</tr>
                   <itype lang="greek" opt="n" TEIform="itype">w</itype>) as <foreign lang="greek" TEIform="foreign">a)kh/ratos</foreign> fr. <foreign lang="greek" TEIform="foreign">khrai/nw</foreign>.)</sense>
             </entryFree>
             <entryFree id="n47940"
@@ -15031,7 +15031,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <title TEIform="title">H.</title>
                      <biblScope TEIform="biblScope">2.133</biblScope>
                   </bibl>): from the short form <itype lang="greek" opt="n" TEIform="itype">fa^</itype> (for <itype lang="greek" opt="n" TEIform="itype">f</itype>
-                  <tr opt="n" TEIform="tr">ṇ</tr>) come <tns opt="n" TEIform="tns">pf.</tns> 
+                  <tr opt="n" TEIform="tr">n̥</tr>) come <tns opt="n" TEIform="tns">pf.</tns> 
                   <gramGrp opt="n" TEIform="gramGrp">
                      <gram type="voice" opt="n" TEIform="gram">Pass.</gram>
                   </gramGrp> 
@@ -15133,7 +15133,7 @@ Preamble and TEI header for loose SGML LSJ.
                   <tr opt="n" TEIform="tr">slain</tr>, Id., found in compds. <foreign lang="greek" TEIform="foreign">*)arei/-fatos, mulh/-fatos, o)dunh/-fatos, puri/-fatos</foreign>. (I.-<bibl default="NO" TEIform="bibl">
                      <author TEIform="author">E.</author>
                   </bibl> 
-                  <tr opt="n" TEIform="tr">g[uglide]hen-</tr> cf. Skt. <tr opt="n" TEIform="tr">hánti</tr>, pl. <tr opt="n" TEIform="tr">ghnánti</tr>, Hittite <tr opt="n" TEIform="tr">kuenzi</tr>, pl. <tr opt="n" TEIform="tr">kunanzi</tr> 'strike', 'kill'; <tr opt="n" TEIform="tr">g[uglide]hon-</tr> in Gr. <foreign lang="greek" TEIform="foreign">fo/nos</foreign>; <tr opt="n" TEIform="tr">g[uglide]hn-</tr> in Skt. <tr opt="n" TEIform="tr">ghn-ánti</tr>, Gr. <foreign lang="greek" TEIform="foreign">e)/-pe-fn-on</foreign> (redupl.); <tr opt="n" TEIform="tr">g[uglide]hṇ-</tr> in Skt. <tr opt="n" TEIform="tr">-hata-</tr>, Gr. <foreign lang="greek" TEIform="foreign">-fato-, pe/fatai</foreign>, etc.)</sense>
+                  <tr opt="n" TEIform="tr">g[uglide]hen-</tr> cf. Skt. <tr opt="n" TEIform="tr">hánti</tr>, pl. <tr opt="n" TEIform="tr">ghnánti</tr>, Hittite <tr opt="n" TEIform="tr">kuenzi</tr>, pl. <tr opt="n" TEIform="tr">kunanzi</tr> 'strike', 'kill'; <tr opt="n" TEIform="tr">g[uglide]hon-</tr> in Gr. <foreign lang="greek" TEIform="foreign">fo/nos</foreign>; <tr opt="n" TEIform="tr">g[uglide]hn-</tr> in Skt. <tr opt="n" TEIform="tr">ghn-ánti</tr>, Gr. <foreign lang="greek" TEIform="foreign">e)/-pe-fn-on</foreign> (redupl.); <tr opt="n" TEIform="tr">g[uglide]hn̥-</tr> in Skt. <tr opt="n" TEIform="tr">-hata-</tr>, Gr. <foreign lang="greek" TEIform="foreign">-fato-, pe/fatai</foreign>, etc.)</sense>
             </entryFree>
             <entryFree id="n48039"
                        key="qeiogenh/s"
@@ -47775,7 +47775,7 @@ Preamble and TEI header for loose SGML LSJ.
                   <mood opt="n" TEIform="mood">inf.</mood> 
                   <foreign lang="greek" TEIform="foreign">qanei=n</foreign> ib.<bibl default="NO" TEIform="bibl">
                      <biblScope TEIform="biblScope">1418.13</biblScope>
-                  </bibl>:—in <tns opt="n" TEIform="tns">pres.</tns> and <tns opt="n" TEIform="tns">impf.</tns>, <tr opt="n" TEIform="tr">die</tr>, as well of natural as of violent death; in <tns opt="n" TEIform="tns">aor.</tns> and <tns opt="n" TEIform="tns">pf.</tns>, <tr opt="n" TEIform="tr">to be dead</tr> (cf. <foreign lang="greek" TEIform="foreign">ti/ tou\s qano(/ntas ou)k e)a=|s teqnhke/nai</foreign>; <bibl n="urn:cts:greekLit:tlg0461.tlg001:12:3"
+                  </bibl>:—in <tns opt="n" TEIform="tns">pres.</tns> and <tns opt="n" TEIform="tns">impf.</tns>, <tr opt="n" TEIform="tr">die</tr>, as well of natural as of violent death; in <tns opt="n" TEIform="tns">aor.</tns> and <tns opt="n" TEIform="tns">pf.</tns>, <tr opt="n" TEIform="tr">to be dead</tr> (cf. <foreign lang="greek" TEIform="foreign">ti/ tou\s qano/ntas ou)k e)a=|s teqnhke/nai</foreign>; <bibl n="urn:cts:greekLit:tlg0461.tlg001:12:3"
                         default="NO"
                         TEIform="bibl">
                      <author TEIform="author">Eup.</author>
@@ -52968,7 +52968,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl> (I.-<bibl default="NO" TEIform="bibl">
                      <author TEIform="author">E.</author>
                   </bibl> 
-                  <tr opt="n" TEIform="tr">dhers-</tr> in <foreign lang="greek" TEIform="foreign">qe/rsos</foreign> (older than <foreign lang="greek" TEIform="foreign">qa/rsos</foreign> and <foreign lang="greek" TEIform="foreign">qra/sos</foreign>), <tr opt="n" TEIform="tr">dhṛs-</tr> in <foreign lang="greek" TEIform="foreign">qrasu/s</foreign>, Skt. <tr opt="n" TEIform="tr">dhṛ[snull ]ṇú-</tr> 'bold', cf. Engl. <tr opt="n" TEIform="tr">dare, durst.</tr>)</sense>
+                  <tr opt="n" TEIform="tr">dhers-</tr> in <foreign lang="greek" TEIform="foreign">qe/rsos</foreign> (older than <foreign lang="greek" TEIform="foreign">qa/rsos</foreign> and <foreign lang="greek" TEIform="foreign">qra/sos</foreign>), <tr opt="n" TEIform="tr">dhr̥s-</tr> in <foreign lang="greek" TEIform="foreign">qrasu/s</foreign>, Skt. <tr opt="n" TEIform="tr">dhṛ[snull ]ṇú-</tr> 'bold', cf. Engl. <tr opt="n" TEIform="tr">dare, durst.</tr>)</sense>
             </entryFree>
             <entryFree id="n49047"
                        key="qrasu/splagxnos"

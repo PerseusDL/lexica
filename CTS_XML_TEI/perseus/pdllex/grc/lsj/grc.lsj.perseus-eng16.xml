@@ -3438,7 +3438,7 @@ Preamble and TEI header for loose SGML LSJ.
                   <foreign lang="greek" TEIform="foreign">w)ba/lleto: diwqei=to,</foreign> 
                   <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Hsch.</author>
-                  </bibl> : perh. from <foreign lang="greek" TEIform="foreign">o)b</foreign>ḷ-y<itype lang="greek" opt="n" TEIform="itype">w</itype> ; cf. <foreign lang="greek" TEIform="foreign">o)belo/s.</foreign>
+                  </bibl> : perh. from <foreign lang="greek" TEIform="foreign">o)b</foreign>l̥-y<itype lang="greek" opt="n" TEIform="itype">w</itype> ; cf. <foreign lang="greek" TEIform="foreign">o)belo/s.</foreign>
                </sense>
             </entryFree>
             <entryFree id="n71900"
@@ -71795,8 +71795,8 @@ Preamble and TEI header for loose SGML LSJ.
                         default="NO"
                         TEIform="bibl">
                      <biblScope TEIform="biblScope">2.4</biblScope>
-                  </bibl> ; <foreign lang="greek" TEIform="foreign">*kurhnai=oi ta\ peri\</foreign> B<cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">a/tton ou)damw=s -e/ousi *qhrai/oisi</quote> 
+                  </bibl> ; <foreign lang="greek" TEIform="foreign">*kurhnai=oi ta\ peri\</foreign> <cit TEIform="cit">
+                     <quote lang="greek" TEIform="quote">*ba/tton ou)damw=s -e/ousi *qhrai/oisi</quote> 
                      <bibl n="urn:cts:greekLit:tlg0016.tlg001.perseus-grc1:4:154"
                            default="NO"
                            TEIform="bibl">
@@ -132268,7 +132268,7 @@ Preamble and TEI header for loose SGML LSJ.
                         TEIform="bibl">
                      <author TEIform="author">Theoc.</author>
                      <biblScope TEIform="biblScope">13.30</biblScope>
-                  </bibl>; <foreign lang="greek" TEIform="foreign">toi=siou(/tw ei)=xeo(/rmou</foreign> those whom the <tr opt="n" TEIform="tr">anchorage</tr> permitted to do so, <bibl n="urn:cts:greekLit:tlg0016.tlg001.perseus-grc1:7:188"
+                  </bibl>; <foreign lang="greek" TEIform="foreign">toi=si ou(/tw ei)=xe o(/rmou</foreign> those whom the <tr opt="n" TEIform="tr">anchorage</tr> permitted to do so, <bibl n="urn:cts:greekLit:tlg0016.tlg001.perseus-grc1:7:188"
                         default="NO"
                         TEIform="bibl">
                      <author TEIform="author">Hdt.</author>
@@ -164937,7 +164937,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl> (<placeName TEIform="placeName">Lindos</placeName>), <bibl default="NO" TEIform="bibl">
                      <title TEIform="title">SIG</title>
                      <biblScope TEIform="biblScope">765.17</biblScope>
-                  </bibl> (ibid., <date TEIform="date">i B. C.</date>); <foreign lang="greek" TEIform="foreign">*)apo/llwn *Ou)/lios</foreign> also at Miletus and Delos acc. to <bibl n="urn:cts:greekLit:tlg0099.tlg001.perseus-grc1:14:1:6"
+                  </bibl> (ibid., <date TEIform="date">i B. C.</date>); <foreign lang="greek" TEIform="foreign">*)apo/llwn *ou)/lios</foreign> also at Miletus and Delos acc. to <bibl n="urn:cts:greekLit:tlg0099.tlg001.perseus-grc1:14:1:6"
                         default="NO"
                         TEIform="bibl">
                      <author TEIform="author">Str.</author>

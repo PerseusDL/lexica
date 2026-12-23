@@ -1499,7 +1499,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">Ch.</title>
                         <biblScope TEIform="biblScope">497</biblScope>
                      </bibl>
-                  </cit>; <foreign lang="greek" TEIform="foreign">a)/o(NUM)ton toi=s paidi/ois</foreign> Sophr.l.c.; <cit TEIform="cit">
+                  </cit>; <foreign lang="greek" TEIform="foreign">a)/rton toi=s paidi/ois</foreign> Sophr.l.c.; <cit TEIform="cit">
                      <quote lang="greek" TEIform="quote">tina\ para/ tina</quote> 
                      <bibl default="NO" TEIform="bibl">
                         <author TEIform="author">Id.</author>
@@ -3581,8 +3581,8 @@ Preamble and TEI header for loose SGML LSJ.
                   <author TEIform="author">Cypr.</author>
                </bibl> acc. sg. <foreign lang="greek" TEIform="foreign">i)</foreign>
                <sense id="n49735.0" n="A" level="1" opt="n" TEIform="sense">
-                  <tr opt="n" TEIform="tr">j</tr>a<cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">th=ran</quote> 
+                  <tr opt="n" TEIform="tr">j</tr><cit TEIform="cit">
+                     <quote lang="greek" TEIform="quote">ath=ran</quote> 
                      <bibl default="NO" TEIform="bibl">
                         <title TEIform="title">Inscr.Cypr.</title>
                         <biblScope TEIform="biblScope">135.3</biblScope>
@@ -14676,7 +14676,7 @@ Preamble and TEI header for loose SGML LSJ.
                      </bibl>
                   </cit>:—<gramGrp opt="n" TEIform="gramGrp">
                      <gram type="voice" opt="n" TEIform="gram">Med.</gram>
-                  </gramGrp>, <foreign lang="greek" TEIform="foreign">Bou=s i(reu/sasqai</foreign> oxen <tr opt="n" TEIform="tr">to slaughter for themselves</tr>, <bibl n="urn:cts:greekLit:tlg0012.tlg002.perseus-grc1:19:198"
+                  </gramGrp>, <foreign lang="greek" TEIform="foreign">bou=s i(reu/sasqai</foreign> oxen <tr opt="n" TEIform="tr">to slaughter for themselves</tr>, <bibl n="urn:cts:greekLit:tlg0012.tlg002.perseus-grc1:19:198"
                         default="NO"
                         TEIform="bibl">
                      <biblScope TEIform="biblScope">19.198</biblScope>
@@ -23964,7 +23964,7 @@ Preamble and TEI header for loose SGML LSJ.
                         TEIform="bibl">
                      <biblScope TEIform="biblScope">4.322</biblScope>
                   </bibl>. (Fr. <foreign lang="greek" TEIform="foreign">i(k-a^nv-w, i(k-</foreign>
-                  <tr opt="n" TEIform="tr">ṇ</tr>
+                  <tr opt="n" TEIform="tr">n̥</tr>
                   <foreign lang="greek" TEIform="foreign">v-w</foreign> (cf. <foreign lang="greek" TEIform="foreign">i(kne/omai</foreign>); <gramGrp opt="n" TEIform="gramGrp">
                      <gram type="dialect" opt="n" TEIform="gram">Aeol.</gram>
                   </gramGrp> 
@@ -33432,7 +33432,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <author TEIform="author">Din.</author>
                      <biblScope TEIform="biblScope">2.10</biblScope>
                   </bibl>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">(/inaper w(/rmhto</quote> 
+                     <quote lang="greek" TEIform="quote">i(/naper w(/rmhto</quote> 
                      <bibl n="urn:cts:greekLit:tlg0003.tlg001.perseus-grc1:4:74"
                            default="NO"
                            TEIform="bibl">
@@ -54502,7 +54502,7 @@ Preamble and TEI header for loose SGML LSJ.
                        opt="n"
                        TEIform="entryFree">
                <orth extent="suff" lang="greek" opt="n" TEIform="orth">i)so/tim-os</orth>, <itype lang="greek" opt="n" TEIform="itype">on</itype>, <sense id="n51185.0" n="A" level="1" opt="n" TEIform="sense">
-                  <tr opt="n" TEIform="tr">equal in honour</tr> or <tr opt="n" TEIform="tr">privilege</tr>, <foreign lang="greek" TEIform="foreign">)*apo/llwn</foreign> (i.e. sharing the honours paid to Zeus) <bibl default="NO" TEIform="bibl">
+                  <tr opt="n" TEIform="tr">equal in honour</tr> or <tr opt="n" TEIform="tr">privilege</tr>, <foreign lang="greek" TEIform="foreign">*)apo/llwn</foreign> (i.e. sharing the honours paid to Zeus) <bibl default="NO" TEIform="bibl">
                      <title TEIform="title">OGI</title>
                      <biblScope TEIform="biblScope">234.25</biblScope>
                   </bibl> (Delph., <date TEIform="date">iii B.C.</date>), <tr opt="n" TEIform="tr">CR Acad.Inscr.</tr>

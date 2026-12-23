@@ -25819,7 +25819,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <biblScope TEIform="biblScope">7</biblScope>
                   </bibl>). <bibl default="NO" TEIform="bibl">
                      <biblScope TEIform="biblScope">115</biblScope>
-                  </bibl> (<placeName TEIform="placeName">Amorgos</placeName>). (From <itype lang="greek" opt="n" TEIform="itype">m</itype>ṛ<itype lang="greek" opt="n" TEIform="itype">ptw</itype>, cf. <foreign lang="greek" TEIform="foreign">bra/ptw</foreign>.)</sense>
+                  </bibl> (<placeName TEIform="placeName">Amorgos</placeName>). (From <itype lang="greek" opt="n" TEIform="itype">m</itype>r̥<itype lang="greek" opt="n" TEIform="itype">ptw</itype>, cf. <foreign lang="greek" TEIform="foreign">bra/ptw</foreign>.)</sense>
             </entryFree>
             <entryFree id="n65078"
                        key="ma/rron"
@@ -68003,7 +68003,7 @@ Preamble and TEI header for loose SGML LSJ.
                        opt="n"
                        TEIform="entryFree">
                <orth extent="full" lang="greek" opt="n" TEIform="orth">me/mona</orth>, redupl. <tns opt="n" TEIform="tns">pf.</tns> (with <tns opt="n" TEIform="tns">pres.</tns> sense) of root <itype lang="greek" opt="n" TEIform="itype">men</itype>-, weak form <itype lang="greek" opt="n" TEIform="itype">ma^</itype>- (fr. <sense id="n66239.0" n="A" level="1" opt="n" TEIform="sense">
-                  <tr opt="n" TEIform="tr">mṇ</tr>-), cogn. with <foreign lang="greek" TEIform="foreign">me/nos</foreign> (cf. <bibl n="urn:cts:greekLit:tlg0012.tlg001.perseus-grc1:5:135"
+                  <tr opt="n" TEIform="tr">mn̥</tr>-), cogn. with <foreign lang="greek" TEIform="foreign">me/nos</foreign> (cf. <bibl n="urn:cts:greekLit:tlg0012.tlg001.perseus-grc1:5:135"
                         default="NO"
                         TEIform="bibl">
                      <author TEIform="author">Il.</author>
@@ -129029,12 +129029,10 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl>; <foreign lang="greek" TEIform="foreign">trefo/menoi ou)x u(po\ mhtruia=s a)ll' u(po\ mhtro\s th=s xw/ras</foreign> (sc. <foreign lang="greek" TEIform="foreign">th=s *)attikh=s</foreign>) <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Pl.</author>
                   </bibl>
-                  <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">Mx.</quote> 
-                     <bibl default="NO" TEIform="bibl">
+                  <bibl default="NO" TEIform="bibl">
+                        <title TEIform="title">Mx.</title> 
                         <biblScope TEIform="biblScope">237b</biblScope>
-                     </bibl>
-                  </cit>, cf. <bibl default="NO" TEIform="bibl">
+                     </bibl>, cf. <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Plu.</author>
                      <biblScope TEIform="biblScope">2.201e</biblScope>
                   </bibl>. (Cf. Arm. <tr opt="n" TEIform="tr">mauru</tr> 'stepmother', O<bibl default="NO" TEIform="bibl">
