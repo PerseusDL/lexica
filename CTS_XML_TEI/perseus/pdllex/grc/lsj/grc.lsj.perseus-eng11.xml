@@ -202628,7 +202628,7 @@ Preamble and TEI header for loose SGML LSJ.
                        type="main"
                        opt="n"
                        TEIform="entryFree">
-               <orth extent="suff" lang="greek" opt="n" TEIform="orth">kertom-isth/s</orth> )<itype lang="greek" opt="n" TEIform="itype">kart</itype>- cod.)<foreign lang="greek" TEIform="foreign">: xleuasth/s</foreign>, <bibl default="NO" TEIform="bibl">
+               <orth extent="suff" lang="greek" opt="n" TEIform="orth">kertom-isth/s</orth> (<itype lang="greek" opt="n" TEIform="itype">kart</itype>- cod.)<foreign lang="greek" TEIform="foreign">: xleuasth/s</foreign>, <bibl default="NO" TEIform="bibl">
                   <author TEIform="author">Hsch.</author>
                </bibl>
             </entryFree>
@@ -290307,7 +290307,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </cit>. </sense>
                <sense n="3" id="n59339.2" level="3" opt="n" TEIform="sense"> 
                   <tr opt="n" TEIform="tr">form, fashion</tr>, <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">(/ippou ko/smon a)/eison dourate/ou</quote> 
+                     <quote lang="greek" TEIform="quote">i(/ppou ko/smon a)/eison dourate/ou</quote> 
                      <bibl n="urn:cts:greekLit:tlg0012.tlg002.perseus-grc1:8:492"
                            default="NO"
                            TEIform="bibl">
@@ -317999,7 +317999,7 @@ Preamble and TEI header for loose SGML LSJ.
                        type="main"
                        opt="n"
                        TEIform="entryFree">
-               <orth extent="full" lang="greek" opt="n" TEIform="orth">kro/kos</orth>, <foreign lang="greek" TEIform="foreign">o( </foreign>)<gen lang="greek" opt="n" TEIform="gen">h(</gen>, <bibl n="urn:cts:greekLit:tlg0099.tlg001.perseus-grc1:14:5:5"
+               <orth extent="full" lang="greek" opt="n" TEIform="orth">kro/kos</orth>, <foreign lang="greek" TEIform="foreign">o( </foreign>(<gen lang="greek" opt="n" TEIform="gen">h(</gen>, <bibl n="urn:cts:greekLit:tlg0099.tlg001.perseus-grc1:14:5:5"
                      default="NO"
                      TEIform="bibl">
                   <author TEIform="author">Str.</author>

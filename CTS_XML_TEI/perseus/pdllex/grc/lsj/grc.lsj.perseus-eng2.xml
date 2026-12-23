@@ -9834,7 +9834,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <author TEIform="author">Arist.</author>
                      <title TEIform="title">Ath.</title>
                      <biblScope TEIform="biblScope">63.2</biblScope>
-                  </bibl>. (Lat. <tr opt="n" TEIform="tr">glans,</tr> Slav. <foreign lang="greek" TEIform="foreign">želą<itype lang="greek" opt="n" TEIform="itype">di^</itype>,</foreign> Lith. <foreign lang="greek" TEIform="foreign">gi\le_.</foreign>)</sense>
+                  </bibl>. (Lat. <tr opt="n" TEIform="tr">glans,</tr> Slav. <tr opt="n" TEIform="tr">želądĭ,</tr> Lith. <tr opt="n" TEIform="tr">gìlē.</tr>)</sense>
             </entryFree>
             <entryFree id="n19237"
                        key="balanofage/w"
@@ -19464,7 +19464,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">Aut.</title>
                         <biblScope TEIform="biblScope">26.6</biblScope>
                      </bibl>
-                  </cit>. (<tr opt="n" TEIform="tr">guṛr-u-</tr> from <tr opt="n" TEIform="tr">gu[rmacr ]ṛ-u-,</tr> Skt. <tr opt="n" TEIform="tr">gurús</tr> 'heavy', Lat. <tr opt="n" TEIform="tr">gravis</tr> (from fem. <tr opt="n" TEIform="tr">gur[schwa]wī-</tr>), Goth. <tr opt="n" TEIform="tr">kaúrus</tr> 'heavy'.)</sense>
+                  </cit>. (<tr opt="n" TEIform="tr">g<hi rend="sup" TEIform="hi">u</hi>ṛr-u-</tr> from <tr opt="n" TEIform="tr">g<hi rend="sup" TEIform="hi">u</hi>[rmacr ]ṛ-u-,</tr> Skt. <tr opt="n" TEIform="tr">gurús</tr> 'heavy', Lat. <tr opt="n" TEIform="tr">gravis</tr> (from fem. <tr opt="n" TEIform="tr">gur[schwa]wī-</tr>), Goth. <tr opt="n" TEIform="tr">kaúrus</tr> 'heavy'.)</sense>
             </entryFree>
             <entryFree id="n19478"
                        key="barusarkos"

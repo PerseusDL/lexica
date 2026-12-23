@@ -26477,7 +26477,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <gram type="dialect" opt="n" TEIform="gram">Att.</gram>
                   </gramGrp> 
                   <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">)kexh/nh</quote> 
+                     <quote lang="greek" TEIform="quote">'kexh/nh</quote> 
                      <bibl n="urn:cts:greekLit:tlg0019.tlg001.perseus-grc1:10"
                            default="NO"
                            TEIform="bibl">

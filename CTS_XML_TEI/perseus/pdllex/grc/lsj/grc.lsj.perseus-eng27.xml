@@ -13834,7 +13834,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <title TEIform="title">R.</title>
                         <biblScope TEIform="biblScope">474d</biblScope>
                      </bibl>
-                  </cit>; <foreign lang="greek" TEIform="foreign">ou)k e)nw(/.,</foreign> 
+                  </cit>; <foreign lang="greek" TEIform="foreign">ou)k e)n w(/.,</foreign> 
                   <xr opt="n" TEIform="xr">
                      <lbl opt="n" TEIform="lbl">=</lbl> 
                      <ref targOrder="U" lang="greek" TEIform="ref">presbu/teros</ref>

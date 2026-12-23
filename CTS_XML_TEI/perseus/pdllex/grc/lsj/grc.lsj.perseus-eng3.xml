@@ -13586,7 +13586,7 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl> W., etc.:—<gramGrp opt="n" TEIform="gramGrp">
                      <gram type="voice" opt="n" TEIform="gram">Med.</gram>
                   </gramGrp>, <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">to\ a)/lloh(/misu tou= sw/matos geitoneu/etai tau/th| th=| i)/cei</quote> 
+                     <quote lang="greek" TEIform="quote">to\ a)/llo h(/misu tou= sw/matos geitoneu/etai tau/th| th=| i)/cei</quote> 
                      <bibl n="urn:cts:greekLit:tlg0627.tlg009.perseus-grc1:18"
                            default="NO"
                            TEIform="bibl">

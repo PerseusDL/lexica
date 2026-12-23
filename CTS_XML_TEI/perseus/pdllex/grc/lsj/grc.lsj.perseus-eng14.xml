@@ -43730,7 +43730,7 @@ Preamble and TEI header for loose SGML LSJ.
                         TEIform="bibl">
                      <author TEIform="author">Il.</author>
                      <biblScope TEIform="biblScope">5.665</biblScope>
-                  </bibl>; <foreign lang="greek" TEIform="foreign">noe/w fresi\ timh/s</foreign>u<itype lang="greek" opt="n" TEIform="itype">sqai</itype> 
+                  </bibl>; <foreign lang="greek" TEIform="foreign">noe/w fresi\ timh/sa</foreign><itype lang="greek" opt="n" TEIform="itype">sqai</itype> 
                   <bibl n="urn:cts:greekLit:tlg0012.tlg001.perseus-grc1:22:235"
                         default="NO"
                         TEIform="bibl">

@@ -5615,7 +5615,7 @@ Preamble and TEI header for loose SGML LSJ.
                   <date TEIform="date">(iii A. D.)</date>, etc. (Prob. from <foreign lang="greek" TEIform="foreign">u(-,</foreign> cf. Skt. <tr opt="n" TEIform="tr">su-</tr> 'well', and <foreign lang="greek" TEIform="foreign">-gih-,</foreign> I.-<bibl default="NO" TEIform="bibl">
                      <author TEIform="author">E.</author>
                   </bibl> 
-                  <foreign lang="greek" TEIform="foreign">guiyē</foreign> cf. <tr opt="n" TEIform="tr">guiyō</tr> in <foreign lang="greek" TEIform="foreign">biw=nai.</foreign>)</sense>
+                  <tr opt="n" TEIform="tr">g[uglide]iyē-</tr> cf. <tr opt="n" TEIform="tr">g[uglide]iyō-</tr> in <foreign lang="greek" TEIform="foreign">biw=nai.</foreign>)</sense>
             </entryFree>
             <entryFree id="n106210"
                        key="u(giozugi/a"
@@ -13674,7 +13674,7 @@ Preamble and TEI header for loose SGML LSJ.
                         <biblScope TEIform="biblScope">44.45</biblScope>
                      </bibl>
                   </cit>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">ou)x i(kano/n moi to\u(/.</quote> 
+                     <quote lang="greek" TEIform="quote">ou)x i(kano/n moi to\ u(/.</quote> 
                      <bibl n="urn:cts:greekLit:tlg0014.tlg045.perseus-grc1:47"
                            default="NO"
                            TEIform="bibl">
@@ -16848,7 +16848,7 @@ Preamble and TEI header for loose SGML LSJ.
                        opt="n"
                        TEIform="entryFree">
                <orth extent="full" lang="greek" opt="n" TEIform="orth">u(/lassa:</orth> 
-               <foreign lang="greek" TEIform="foreign">h( zul(e)<itype lang="greek" opt="n" TEIform="itype">i/a</itype>, kai\ fruganismo/s,</foreign> 
+               <foreign lang="greek" TEIform="foreign">h( cul(e)<itype lang="greek" opt="n" TEIform="itype">i/a</itype>, kai\ fruganismo/s,</foreign> 
                <bibl default="NO" TEIform="bibl">
                   <author TEIform="author">Hsch.</author>
                </bibl> (Either <abbr TEIform="abbr">f.l.</abbr> or Thess. for <foreign lang="greek" TEIform="foreign">u(lasi/a;</foreign> cf. <sense id="n106595.0" n="A" level="1" opt="n" TEIform="sense">
@@ -57693,7 +57693,7 @@ Preamble and TEI header for loose SGML LSJ.
                         TEIform="bibl">
                      <title TEIform="title">Rh.</title>
                      <biblScope TEIform="biblScope">1368a25</biblScope>
-                  </bibl>; <foreign lang="greek" TEIform="foreign">tw=n h)qw=n</foreign> (sc. <foreign lang="greek" TEIform="foreign">tou= )*epikou/rou</foreign>) <bibl default="NO" TEIform="bibl">
+                  </bibl>; <foreign lang="greek" TEIform="foreign">tw=n h)qw=n</foreign> (sc. <foreign lang="greek" TEIform="foreign">tou= *)epikou/rou</foreign>) <bibl default="NO" TEIform="bibl">
                      <title TEIform="title">IG</title>
                      <biblScope TEIform="biblScope">22.1099.27</biblScope>
                   </bibl> (Epist. Plotinae), cf. <bibl default="NO" TEIform="bibl">

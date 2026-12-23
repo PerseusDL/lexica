@@ -1107,7 +1107,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                      <hi rend="bold" TEIform="hi">Aëtius</hi> Medicus [Aët.] <date TEIform="date">vi A.D.</date>
    Editio Aldina, Venice 1534 (Lib. i-viii); Lib. vii 1-90, ed.
       J. Hirschberg, Leipzig 1899; Lib. ix, ed. S. Zervos, <foreign lang="greek" TEIform="foreign">*)aqhna=</foreign>
-      xxiii (1911) p. 265; Lib. xi, ed. C. Daremberg &amp; C. E. Ruell<foreign lang="greek" TEIform="foreign">e</foreign>,
+      xxiii (1911) p. 265; Lib. xi, ed. C. Daremberg &amp; C. E. Ruelle,
       </item>
                   <item TEIform="item">
                      <title TEIform="title">Ruf&lt;*&gt;s,</title> Paris 1879, p. 85; Lib. xii, ed. G. A. Kostomiris, Paris
@@ -22379,7 +22379,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <title TEIform="title">h.Cer.</title>
                         <biblScope TEIform="biblScope">34</biblScope>
                      </bibl>
-                  </cit>; <foreign lang="greek" TEIform="foreign">T<itype lang="greek" opt="n" TEIform="itype">i/gris</itype>
+                  </cit>; <foreign lang="greek" TEIform="foreign"><itype lang="greek" opt="n" TEIform="itype">*ti/gris</itype>
                   </foreign> 
                   <bibl default="NO" TEIform="bibl">
                      <title TEIform="title">AP</title>
@@ -23122,14 +23122,12 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         TEIform="bibl">
                      <author TEIform="author">Orib.</author>
                      <biblScope TEIform="biblScope">45.18.32</biblScope>
-                  </bibl>, <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">Ae+t.</quote> 
-                     <bibl n="urn:cts:greekLit:tlg0722.tlg001:7:95"
+                  </bibl>, <bibl n="urn:cts:greekLit:tlg0722.tlg001:7:95"
                            default="NO"
                            TEIform="bibl">
+                        <author TEIform="author">Aët.</author> 
                         <biblScope TEIform="biblScope">7.95</biblScope>
-                     </bibl>
-                  </cit>.</sense>
+                     </bibl>.</sense>
             </entryFree>
             <entryFree id="n387"
                        key="a)ggei=on"
@@ -30218,7 +30216,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                      <author TEIform="author">Procl.</author> 
                      <title TEIform="title">in Euc.</title>
                      <biblScope TEIform="biblScope">20.25F.</biblScope>
-                  </bibl>: metaph., <foreign lang="greek" TEIform="foreign">th=sn(/lhs</foreign> Id. <tr opt="n" TEIform="tr">in R.</tr>
+                  </bibl>: metaph., <foreign lang="greek" TEIform="foreign">th=s u(/lhs</foreign> Id. <tr opt="n" TEIform="tr">in R.</tr>
                   <bibl n="urn:cts:greekLit:tlg4036.tlg011:2:150"
                         default="NO"
                         TEIform="bibl">
@@ -70411,7 +70409,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                      <author TEIform="author">Od.</author>
                      <biblScope TEIform="biblScope">18.135</biblScope>
                   </bibl>. <orth extent="full" lang="greek" opt="n" TEIform="orth">a)e/kassa:</orth> 
-                  <foreign lang="greek" TEIform="foreign">a)/kousa</foreign>m <bibl default="NO" TEIform="bibl">
+                  <foreign lang="greek" TEIform="foreign">a)/kousa,</foreign> <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Hsch.</author>
                   </bibl> 
                   <orth extent="full" lang="greek" opt="n" TEIform="orth">a)e/kasti</orth>, <pos opt="n" TEIform="pos">Adv.</pos>, etym. of <foreign lang="greek" TEIform="foreign">a)e/khti</foreign>, <bibl n="urn:cts:greekLit:tlg0082.tlg003:233:26"
@@ -87327,7 +87325,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                      <biblScope TEIform="biblScope">19.2</biblScope>
                   </bibl>,<bibl default="NO" TEIform="bibl">
                      <biblScope TEIform="biblScope">37</biblScope>
-                  </bibl>; voc. <foreign lang="greek" TEIform="foreign">ai)gipo/dh II<itype lang="greek" opt="n" TEIform="itype">a/n</itype>
+                  </bibl>; voc. <foreign lang="greek" TEIform="foreign">ai)gipo/dh <itype lang="greek" opt="n" TEIform="itype">*pa/n</itype>
                   </foreign> 
                   <bibl default="NO" TEIform="bibl">
                      <title TEIform="title">AP</title>
@@ -89365,8 +89363,8 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                   <tr opt="n" TEIform="tr">ao</tr> and <itype lang="greek" opt="n" TEIform="itype">ew</itype>; <gramGrp opt="n" TEIform="gramGrp">
                      <gram type="dialect" opt="n" TEIform="gram">Dor.</gram>
                   </gramGrp> 
-                  <orth extent="full" lang="greek" opt="n" TEIform="orth">)*ai/+das,</orth> 
-                  <itype lang="greek" opt="n" TEIform="itype">a</itype>, used by Trag., in lyr.and anap.: gen. <foreign lang="greek" TEIform="foreign">)/*ai+dos</foreign>, dat. <foreign lang="greek" TEIform="foreign">)/*ai+di</foreign>, <bibl default="NO" TEIform="bibl">
+                  <orth extent="full" lang="greek" opt="n" TEIform="orth">*)ai/+das,</orth> 
+                  <itype lang="greek" opt="n" TEIform="itype">a</itype>, used by Trag., in lyr.and anap.: gen. <foreign lang="greek" TEIform="foreign">*)/ai+dos</foreign>, dat. <foreign lang="greek" TEIform="foreign">*)/ai+di</foreign>, <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Hom.</author>
                   </bibl>, Trag., <abbr TEIform="abbr">v.</abbr> infr.: (perh. <foreign lang="greek" TEIform="foreign">a)-</foreign> priv., <foreign lang="greek" TEIform="foreign">i)dei=n</foreign>):—in <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Hom.</author>
@@ -91763,7 +91761,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                        type="main"
                        opt="n"
                        TEIform="entryFree">
-               <orth extent="suff" lang="greek" opt="n" TEIform="orth">ai)qero-nai/a</orth>, etym. of <foreign lang="greek" TEIform="foreign">)*aqhna=</foreign>, <bibl n="urn:cts:greekLit:tlg0654.tlg002:20" default="NO" TEIform="bibl">
+               <orth extent="suff" lang="greek" opt="n" TEIform="orth">ai)qero-nai/a</orth>, etym. of <foreign lang="greek" TEIform="foreign">*)aqhna=</foreign>, <bibl n="urn:cts:greekLit:tlg0654.tlg002:20" default="NO" TEIform="bibl">
                   <author TEIform="author">Corn.</author>
                   <title TEIform="title">ND</title>
                   <biblScope TEIform="biblScope">20</biblScope>
@@ -153164,7 +153162,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                      <title TEIform="title">EN</title>
                      <biblScope TEIform="biblScope">1108a20</biblScope>
                   </bibl>. </sense>
-               <sense n="III" id="n4071.7" level="2" opt="n" TEIform="sense"> *)a. personified, <bibl n="urn:cts:greekLit:tlg1342.tlg001:1" default="NO" TEIform="bibl">
+               <sense n="III" id="n4071.7" level="2" opt="n" TEIform="sense"> <foreign lang="greek" TEIform="foreign">*)a.</foreign> personified, <bibl n="urn:cts:greekLit:tlg1342.tlg001:1" default="NO" TEIform="bibl">
                      <author TEIform="author">Emp.</author>
                      <biblScope TEIform="biblScope">1</biblScope>
                   </bibl>, <bibl n="urn:cts:greekLit:tlg1562.tlg001:1:29"
@@ -163035,7 +163033,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <title TEIform="title">OT</title>
                         <biblScope TEIform="biblScope">1206</biblScope>
                      </bibl>
-                  </cit>; <foreign lang="greek" TEIform="foreign">h käta\ to/pon a)</foreign>. <bibl n="urn:cts:greekLit:tlg0086.tlg043:485a:22"
+                  </cit>; <foreign lang="greek" TEIform="foreign">h kata\ to/pon a)</foreign>. <bibl n="urn:cts:greekLit:tlg0086.tlg043:485a:22"
                         default="NO"
                         TEIform="bibl">
                      <author TEIform="author">Arist.</author> 
@@ -165356,12 +165354,10 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <author TEIform="author">Pl.</author>
                      </bibl>
                   </cit>
-                  <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">Grg.</quote> 
-                     <bibl default="NO" TEIform="bibl">
+                  <bibl default="NO" TEIform="bibl">
+                        <title TEIform="title">Grg.</title> 
                         <biblScope TEIform="biblScope">451c</biblScope>
-                     </bibl>
-                  </cit>; <cit TEIform="cit">
+                     </bibl>; <cit TEIform="cit">
                      <quote lang="greek" TEIform="quote">u(p' a)llh/lwn</quote> 
                      <bibl n="urn:cts:greekLit:tlg0085.tlg004.perseus-grc1:821"
                            default="NO"
@@ -165673,8 +165669,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                <orth extent="suff" lang="greek" opt="n" TEIform="orth">a)llo-dapo/s</orth>, <itype lang="greek" opt="n" TEIform="itype">h/</itype>, <itype lang="greek" opt="n" TEIform="itype">o/n</itype>, (perh. <foreign lang="greek" TEIform="foreign">a)llod-</foreign>, cf. Lat.<sense id="n4446.0" n="A" level="1" opt="n" TEIform="sense">
                   <tr opt="n" TEIform="tr">aliud</tr>, <foreign lang="greek" TEIform="foreign">-apos</foreign> 
                   <abbr TEIform="abbr">=</abbr>  
-                  <foreign lang="greek" TEIform="foreign">-ṇq[uglide]<itype lang="greek" opt="n" TEIform="itype">os</itype>
-                  </foreign>, cf. Lat. <tr opt="n" TEIform="tr">long-inquus) belonging to another people</tr> or <tr opt="n" TEIform="tr">land, foreign</tr>, <bibl n="urn:cts:greekLit:tlg0012.tlg001.perseus-grc1:16:550"
+                  <tr opt="n" TEIform="tr">-ṇq[uglide]os</tr>, cf. Lat. <tr opt="n" TEIform="tr">long-inquus) belonging to another people</tr> or <tr opt="n" TEIform="tr">land, foreign</tr>, <bibl n="urn:cts:greekLit:tlg0012.tlg001.perseus-grc1:16:550"
                         default="NO"
                         TEIform="bibl">
                      <author TEIform="author">Il.</author> 
@@ -170023,7 +170018,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <biblScope TEIform="biblScope">8.30</biblScope>
                      </bibl>
                   </cit>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">e)pei/per a)/llws . . ei)s *)/Argos ki/eis</quote> 
+                     <quote lang="greek" TEIform="quote">e)pei/per a)/llws . . ei)s *)/argos ki/eis</quote> 
                      <bibl n="urn:cts:greekLit:tlg0085.tlg006.perseus-grc1:680"
                            default="NO"
                            TEIform="bibl">
@@ -191605,7 +191600,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                        TEIform="entryFree">
                <orth extent="full" lang="greek" opt="n" TEIform="orth">a)melw/|dhtos</orth>, <itype lang="greek" opt="n" TEIform="itype">on</itype>, <sense id="n5145.0" n="A" level="1" opt="n" TEIform="sense">
                   <tr opt="n" TEIform="tr">unmelodic,</tr> 
-                  <foreign lang="greek" TEIform="foreign">D<itype lang="greek" opt="n" TEIform="itype">iasth/mata</itype>
+                  <foreign lang="greek" TEIform="foreign"><itype lang="greek" opt="n" TEIform="itype">diasth/mata</itype>
                   </foreign> 
                   <bibl n="urn:cts:greekLit:tlg0088.tlg001:p.25M"
                         default="NO"
@@ -203436,7 +203431,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                   </bibl> 
                   <xr opt="n" TEIform="xr">
                      <lbl opt="n" TEIform="lbl">s.v.</lbl> 
-                     <ref targOrder="U" lang="greek" TEIform="ref">Klari/a;</ref>
+                     <ref targOrder="U" lang="greek" TEIform="ref">*klari/a;</ref>
                   </xr> 
                   <abbr TEIform="abbr">=</abbr>  
                   <tr opt="n" TEIform="tr">pampinus,</tr> 
@@ -368861,7 +368856,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                      <author TEIform="author">Plb.</author>
                      <biblScope TEIform="biblScope">1.22.8</biblScope>
                   </bibl>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">to\n au)xe/na tou=i(/ppou</quote> 
+                     <quote lang="greek" TEIform="quote">to\n au)xe/na tou= i(/ppou</quote> 
                      <bibl n="urn:cts:greekLit:tlg0018.tlg001:1:311"
                            default="NO"
                            TEIform="bibl">
@@ -390114,7 +390109,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                        opt="n"
                        TEIform="entryFree">
                <orth extent="full" lang="greek" opt="n" TEIform="orth">a)nwfa/lakros</orth> 
-               <foreign lang="greek" TEIform="foreign">[fa(/], <itype lang="greek" opt="n" TEIform="itype">on</itype>,</foreign> 
+               <foreign lang="greek" TEIform="foreign">[fa^], <itype lang="greek" opt="n" TEIform="itype">on</itype>,</foreign> 
                <sense id="n10977.0" n="A" level="1" opt="n" TEIform="sense">
                   <tr opt="n" TEIform="tr">bald on top,</tr> 
                   <bibl n="urn:cts:greekLit:tlg0363.tlg007:143" default="NO" TEIform="bibl">
@@ -392259,7 +392254,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <biblScope TEIform="biblScope">1.3</biblScope>
                      </bibl>
                   </cit>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">Kthsi/as ou)k w)\n a).</quote> 
+                     <quote lang="greek" TEIform="quote">*kthsi/as ou)k w)\n a).</quote> 
                      <bibl n="urn:cts:greekLit:tlg0086.tlg014:606a:8"
                            default="NO"
                            TEIform="bibl">
@@ -397534,7 +397529,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <author TEIform="author">Mosch.</author>
                         <biblScope TEIform="biblScope">4.110</biblScope>
                      </bibl>
-                  </cit>; cf. <foreign lang="greek" TEIform="foreign">a)oze/w.</foreign> (<tr opt="n" TEIform="tr">sṃ-soq[uglide]-iyo-,</tr> cf. Lat. <tr opt="n" TEIform="tr">socius,</tr> 
+                  </cit>; cf. <foreign lang="greek" TEIform="foreign">a)oze/w.</foreign> (<tr opt="n" TEIform="tr">sṃ-soq[uglide]-[iglide]o-,</tr> cf. Lat. <tr opt="n" TEIform="tr">socius,</tr> 
                   <foreign lang="greek" TEIform="foreign">e(/pomai.</foreign>)</sense>
             </entryFree>
             <entryFree id="n11164"
@@ -414632,7 +414627,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <biblScope TEIform="biblScope">312</biblScope>
                      </bibl>
                   </cit>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">e)ca(/pantos eu)= le/gei</quote> 
+                     <quote lang="greek" TEIform="quote">e)c a(/pantos eu)= le/gei</quote> 
                      <tr opt="n" TEIform="tr">in any cause whatever,</tr> 
                      <bibl n="urn:cts:greekLit:tlg0011.tlg007.perseus-grc1:807"
                            default="NO"
@@ -420766,7 +420761,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         TEIform="bibl">
                      <biblScope TEIform="biblScope">4.55</biblScope>
                   </bibl>. </sense>
-               <sense n="2" id="n11723.6" level="3" opt="n" TEIform="sense"> of travellers, <foreign lang="greek" TEIform="foreign">e)poreu/eto e)n a)risterh=| me\n a)pe/rgwn (*poi/teion po/lin ktl.</foreign> 
+               <sense n="2" id="n11723.6" level="3" opt="n" TEIform="sense"> of travellers, <foreign lang="greek" TEIform="foreign">e)poreu/eto e)n a)risterh=| me\n a)pe/rgwn *(roi/teion po/lin ktl.</foreign> 
                   <tr opt="n" TEIform="tr">keeping</tr> Rhoeteium on the left . ., <bibl n="urn:cts:greekLit:tlg0016.tlg001.perseus-grc1:7:43"
                         default="NO"
                         TEIform="bibl">
@@ -429742,7 +429737,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                   </gramGrp>), <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Plu.</author>
                      <biblScope TEIform="biblScope">2.289b</biblScope>
-                  </bibl>; <foreign lang="greek" TEIform="foreign">T<itype lang="greek" opt="n" TEIform="itype">a/raxoi</itype>
+                  </bibl>; <foreign lang="greek" TEIform="foreign"><itype lang="greek" opt="n" TEIform="itype">ta/raxoi</itype>
                   </foreign> 
                   <bibl n="Perseus:abo:pap,Stud.Pal.:volume=5:119r"
                         default="NO"
@@ -431323,7 +431318,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <biblScope TEIform="biblScope">17</biblScope>
                      </bibl>
                   </cit>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">a). To\ me/terion</quote> 
+                     <quote lang="greek" TEIform="quote">a). to\ me/terion</quote> 
                      <bibl default="NO" TEIform="bibl">
                         <author TEIform="author">Id.</author>
                         <biblScope TEIform="biblScope">2.124e</biblScope>
@@ -442709,7 +442704,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <biblScope TEIform="biblScope">267</biblScope>
                      </bibl>
                   </cit>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">pro\s to\ (/*hraion</quote> 
+                     <quote lang="greek" TEIform="quote">pro\s to\ *(/hraion</quote> 
                      <bibl n="urn:cts:greekLit:tlg0016.tlg001.perseus-grc1:9:61"
                            default="NO"
                            TEIform="bibl">
@@ -442830,7 +442825,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <biblScope TEIform="biblScope">76.11</biblScope>
                      </bibl>
                   </cit> (of a statue); <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">(*rh/nou proxoa/s</quote> 
+                     <quote lang="greek" TEIform="quote">*(rh/nou proxoa/s</quote> 
                      <bibl default="NO" TEIform="bibl">
                         <title TEIform="title">AP</title>
                         <biblScope TEIform="biblScope">9.283</biblScope>
@@ -442879,7 +442874,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <biblScope TEIform="biblScope">5.24</biblScope>
                      </bibl>
                   </cit>; more freq. with a Prep., <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">ei)s e)/m' (*ella\s . . a).</quote> 
+                     <quote lang="greek" TEIform="quote">ei)s e)/m' *(ella\s . . a).</quote> 
                      <bibl n="urn:cts:greekLit:tlg0006.tlg018.perseus-grc1:1378"
                            default="NO"
                            TEIform="bibl">
@@ -444673,7 +444668,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                        TEIform="entryFree">
                <orth extent="full" lang="greek" opt="n" TEIform="orth">a)pogefu_ro/w</orth>, <sense id="n12346.0" n="A" level="1" opt="n" TEIform="sense">
                   <tr opt="n" TEIform="tr">bank off, fence with dykes,</tr> 
-                  <foreign lang="greek" TEIform="foreign">th\n M<itype lang="greek" opt="n" TEIform="itype">e/mfin</itype>
+                  <foreign lang="greek" TEIform="foreign">th\n <itype lang="greek" opt="n" TEIform="itype">*me/mfin</itype>
                   </foreign> 
                   <bibl n="urn:cts:greekLit:tlg0016.tlg001.perseus-grc1:2:99"
                         default="NO"
@@ -451059,7 +451054,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                      <author TEIform="author">Hdt.</author>
                      <biblScope TEIform="biblScope">1.193</biblScope>
                   </bibl>; <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">ta(/lla d' a(/n tis kataba/lh a)pe/dwken o)rqew=s</quote> 
+                     <quote lang="greek" TEIform="quote">ta)/lla d' a(/n tis kataba/lh a)pe/dwken o)rqew=s</quote> 
                      <bibl n="urn:cts:greekLit:tlg0541.tlg003:38" default="NO" TEIform="bibl">
                         <author TEIform="author">Men.</author>
                         <title TEIform="title">Georg.</title>
@@ -459745,7 +459740,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                <sense n="II" id="n12738.2" level="2" opt="n" TEIform="sense"> 
                   <tr opt="n" TEIform="tr">call by a name,</tr> esp. by way of disparagement, <tr opt="n" TEIform="tr">stigmatize as . .,</tr> 
                   <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">to\n tou= mane/ntos . . Cu/naimon a)pokalou=ntes</quote> 
+                     <quote lang="greek" TEIform="quote">to\n tou= mane/ntos . . cu/naimon a)pokalou=ntes</quote> 
                      <bibl n="urn:cts:greekLit:tlg0011.tlg003.perseus-grc1:727"
                            default="NO"
                            TEIform="bibl">
@@ -466000,7 +465995,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                <orth extent="full" lang="greek" opt="n" TEIform="orth">a)pokra^te/w</orth>, <sense id="n12932.0" n="A" level="1" opt="n" TEIform="sense">
                   <tr opt="n" TEIform="tr">exceed all others,</tr> 
                   <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">o( Nei=los plh/qei+ [u(/datos] a).</quote> 
+                     <quote lang="greek" TEIform="quote">o( *nei=los plh/qei+ [u(/datos] a).</quote> 
                      <bibl n="urn:cts:greekLit:tlg0016.tlg001.perseus-grc1:4:50"
                            default="NO"
                            TEIform="bibl">
@@ -491655,7 +491650,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                </bibl> (v.infr.), <sense id="n13586.0" n="A" level="1" opt="n" TEIform="sense">
                   <tr opt="n" TEIform="tr">without passage, having no way in, out,</tr> or <tr opt="n" TEIform="tr">through</tr>: hence, </sense>
                <sense n="I" id="n13586.1" level="2" opt="n" TEIform="sense"> of places, <tr opt="n" TEIform="tr">impassable,</tr> 
-                  <foreign lang="greek" TEIform="foreign">pe/lagos, P<itype lang="greek" opt="n" TEIform="itype">hlo/s</itype>,</foreign> 
+                  <foreign lang="greek" TEIform="foreign">pe/lagos, <itype lang="greek" opt="n" TEIform="itype">phlo/s</itype>,</foreign> 
                   <bibl n="urn:cts:greekLit:tlg0059.tlg031:25d" default="NO" TEIform="bibl">
                      <author TEIform="author">Pl.</author>
                      <title TEIform="title">Ti.</title>
@@ -494589,7 +494584,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                      <title TEIform="title">Mete.</title>
                      <biblScope TEIform="biblScope">353b32</biblScope>
                   </bibl>; <tr opt="n" TEIform="tr">having an outflow,</tr> 
-                  <foreign lang="greek" TEIform="foreign">P<itype lang="greek" opt="n" TEIform="itype">hgh/</itype>
+                  <foreign lang="greek" TEIform="foreign"><itype lang="greek" opt="n" TEIform="itype">phgh/</itype>
                   </foreign> 
                   <bibl n="urn:cts:greekLit:tlg2034.tlg008:44" default="NO" TEIform="bibl">
                      <author TEIform="author">Porph.</author>
@@ -498810,14 +498805,12 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                   </cit>, cf. <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Phld.</author>
                   </bibl>
-                  <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">Lib.</quote> 
-                     <bibl n="urn:cts:greekLit:tlg1595.tlg001:p.4O"
+                  <bibl n="urn:cts:greekLit:tlg1595.tlg001:p.4O"
                            default="NO"
                            TEIform="bibl">
+                        <title TEIform="title">Lib.</title> 
                         <biblScope TEIform="biblScope">p.4O.</biblScope>
-                     </bibl>
-                  </cit>; <cit TEIform="cit">
+                     </bibl>; <cit TEIform="cit">
                      <quote lang="greek" TEIform="quote">-moi\ th=s yuxh=s a)po\ tou= sw/matos</quote> 
                      <bibl n="urn:cts:greekLit:tlg1595.tlg113:9" default="NO" TEIform="bibl">
                         <author TEIform="author">Id.</author>
@@ -511417,7 +511410,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <biblScope TEIform="biblScope">4.1632</biblScope>
                      </bibl>
                   </cit>; <foreign lang="greek" TEIform="foreign">a)po/toma</foreign> alone, <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">Mousei=on kai\ *bibl.</quote> 
+                     <quote lang="greek" TEIform="quote">*mousei=on kai\ *bibl.</quote> 
                      <bibl default="NO" TEIform="bibl">
                         <biblScope TEIform="biblScope">1876</biblScope>
                      </bibl>
@@ -513536,7 +513529,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <biblScope TEIform="biblScope">125</biblScope>
                      </bibl>
                   </cit> (lyr.); <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">zw(=on po/nois</quote> 
+                     <quote lang="greek" TEIform="quote">zw=|on po/nois</quote> 
                      <bibl n="urn:cts:greekLit:tlg0018.tlg001:2:341"
                            default="NO"
                            TEIform="bibl">
@@ -528000,7 +527993,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                <orth extent="full" lang="greek" opt="n" TEIform="orth">a)ptere/ws</orth>, <pos opt="n" TEIform="pos">Adv.</pos>, (<foreign lang="greek" TEIform="foreign">a)-,</foreign> 
                <abbr TEIform="abbr">=</abbr>  
                <sense id="n14550.0" n="A" level="1" opt="n" TEIform="sense">
-                  <tr opt="n" TEIform="tr">smṃ-,</tr> 
+                  <tr opt="n" TEIform="tr">sṃ-,</tr> 
                   <foreign lang="greek" TEIform="foreign">ptero/n</foreign>) <tr opt="n" TEIform="tr">quickly, swiftly,</tr> 
                   <bibl n="urn:cts:greekLit:tlg0020.tlg007:96:46"
                         default="NO"
@@ -551742,7 +551735,7 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                         <author TEIform="author">Il.</author>
                         <biblScope TEIform="biblScope">2.611</biblScope>
                      </bibl>
-                  </cit>: also as <pos opt="n" TEIform="pos">Adj.</pos>, <gen lang="greek" opt="n" TEIform="gen">o(</gen>, <gen lang="greek" opt="n" TEIform="gen">h(</gen>, *)a. <foreign lang="greek" TEIform="foreign">kunh=</foreign> prob. in <bibl n="urn:cts:greekLit:tlg0011.tlg008.perseus-grc1:262"
+                  </cit>: also as <pos opt="n" TEIform="pos">Adj.</pos>, <gen lang="greek" opt="n" TEIform="gen">o(</gen>, <gen lang="greek" opt="n" TEIform="gen">h(</gen>, <foreign lang="greek" TEIform="foreign">*)a. kunh=</foreign> prob. in <bibl n="urn:cts:greekLit:tlg0011.tlg008.perseus-grc1:262"
                         default="NO"
                         TEIform="bibl">
                      <author TEIform="author">S.</author>
@@ -597666,12 +597659,10 @@ passage discussed or as substantive works: thus 'Ulp. ad D.' followed by referen
                   <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Luc.</author>
                   </bibl>
-                  <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">Lex.</quote> 
-                     <bibl default="NO" TEIform="bibl">
+                  <bibl default="NO" TEIform="bibl">
+                        <title TEIform="title">Lex.</title> 
                         <biblScope TEIform="biblScope">15</biblScope>
-                     </bibl>
-                  </cit>. </sense>
+                     </bibl>. </sense>
                <sense n="2" id="n16556.1" level="3" opt="n" TEIform="sense"> 
                   <tr opt="n" TEIform="tr">with no mouth,</tr> 
                   <cit TEIform="cit">

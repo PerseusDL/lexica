@@ -129029,12 +129029,10 @@ Preamble and TEI header for loose SGML LSJ.
                   </bibl>; <foreign lang="greek" TEIform="foreign">trefo/menoi ou)x u(po\ mhtruia=s a)ll' u(po\ mhtro\s th=s xw/ras</foreign> (sc. <foreign lang="greek" TEIform="foreign">th=s *)attikh=s</foreign>) <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Pl.</author>
                   </bibl>
-                  <cit TEIform="cit">
-                     <quote lang="greek" TEIform="quote">Mx.</quote> 
-                     <bibl default="NO" TEIform="bibl">
+                  <bibl default="NO" TEIform="bibl">
+                        <title TEIform="title">Mx.</title> 
                         <biblScope TEIform="biblScope">237b</biblScope>
-                     </bibl>
-                  </cit>, cf. <bibl default="NO" TEIform="bibl">
+                     </bibl>, cf. <bibl default="NO" TEIform="bibl">
                      <author TEIform="author">Plu.</author>
                      <biblScope TEIform="biblScope">2.201e</biblScope>
                   </bibl>. (Cf. Arm. <tr opt="n" TEIform="tr">mauru</tr> 'stepmother', O<bibl default="NO" TEIform="bibl">

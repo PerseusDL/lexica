@@ -11808,7 +11808,7 @@ Preamble and TEI header for loose SGML LSJ.
                      <title TEIform="title">Sc.</title>
                      <biblScope TEIform="biblScope">165</biblScope>
                   </bibl>. (<itype lang="greek" opt="n" TEIform="itype">qaum</itype>
-                  <tr opt="n" TEIform="tr">ṇ</tr>
+                  <tr opt="n" TEIform="tr">ṇ-</tr>
                   <foreign lang="greek" TEIform="foreign">to/s</foreign> fr. <foreign lang="greek" TEIform="foreign">qaumai/nw </foreign>(<itype lang="greek" opt="n" TEIform="itype">qaum</itype>
                   <tr opt="n" TEIform="tr">ṇ-y</tr>
                   <itype lang="greek" opt="n" TEIform="itype">w</itype>) as <foreign lang="greek" TEIform="foreign">a)kh/ratos</foreign> fr. <foreign lang="greek" TEIform="foreign">khrai/nw</foreign>.)</sense>
@@ -47775,7 +47775,7 @@ Preamble and TEI header for loose SGML LSJ.
                   <mood opt="n" TEIform="mood">inf.</mood> 
                   <foreign lang="greek" TEIform="foreign">qanei=n</foreign> ib.<bibl default="NO" TEIform="bibl">
                      <biblScope TEIform="biblScope">1418.13</biblScope>
-                  </bibl>:—in <tns opt="n" TEIform="tns">pres.</tns> and <tns opt="n" TEIform="tns">impf.</tns>, <tr opt="n" TEIform="tr">die</tr>, as well of natural as of violent death; in <tns opt="n" TEIform="tns">aor.</tns> and <tns opt="n" TEIform="tns">pf.</tns>, <tr opt="n" TEIform="tr">to be dead</tr> (cf. <foreign lang="greek" TEIform="foreign">ti/ tou\s qano(/ntas ou)k e)a=|s teqnhke/nai</foreign>; <bibl n="urn:cts:greekLit:tlg0461.tlg001:12:3"
+                  </bibl>:—in <tns opt="n" TEIform="tns">pres.</tns> and <tns opt="n" TEIform="tns">impf.</tns>, <tr opt="n" TEIform="tr">die</tr>, as well of natural as of violent death; in <tns opt="n" TEIform="tns">aor.</tns> and <tns opt="n" TEIform="tns">pf.</tns>, <tr opt="n" TEIform="tr">to be dead</tr> (cf. <foreign lang="greek" TEIform="foreign">ti/ tou\s qano/ntas ou)k e)a=|s teqnhke/nai</foreign>; <bibl n="urn:cts:greekLit:tlg0461.tlg001:12:3"
                         default="NO"
                         TEIform="bibl">
                      <author TEIform="author">Eup.</author>
